@@ -138,6 +138,24 @@ def convert_body(lines, posts_dir):
             i += 1
             continue
 
+        # Diagram: "![alt](/assets/diagrams/<file>.svg)" plus an optional "*Figure: ...*" caption line
+        m_img = IMG_LINE.match(line.strip())
+        if m_img:
+            alt, src = m_img.group(1).replace('"', "&quot;"), m_img.group(2)
+            j = i + 1
+            while j < len(lines) and not lines[j].strip():
+                j += 1
+            caption = ""
+            if j < len(lines) and re.match(r"^\*Figure[:.]", lines[j].strip()):
+                caption = lines[j].strip().strip("*").strip()
+                i = j
+            fig = f'<figure class="diagram"><img src="{src}" alt="{alt}" loading="lazy">'
+            if caption:
+                fig += f"<figcaption>{cites(caption)}</figcaption>"
+            out += ["", fig + "</figure>", ""]
+            i += 1
+            continue
+
         # Tables: wrap so they scroll on phones
         if line.startswith("|"):
             block = []
@@ -157,6 +175,7 @@ def convert_body(lines, posts_dir):
     return out, sections, title
 
 
+IMG_LINE = re.compile(r"^!\[([^\]]*)\]\((\S+?)\)$")
 REF_LINE = re.compile(r"^(\d{1,3})\.\s+(.*)$")
 MD_LINK = re.compile(r"^\[(.+?)\]\((\S+?)\)\s*(?:[—-]\s*(.*))?$")
 

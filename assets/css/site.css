@@ -343,3 +343,8 @@ sup.cite a:hover { text-decoration: underline; }
 .chip-dive:hover .mask-bubbles { animation: bubble-pop 1.2s ease-out; }
 @media (prefers-color-scheme: dark) { .chip-dive { box-shadow: inset 0 0 0 1px rgba(95,184,214,.35); } }
 @media (prefers-reduced-motion: reduce) { .chip-dive:hover .mask-bubbles { animation: none; } }
+
+/* Diagrams in the deep dive (SVG files in assets/diagrams/) */
+.post-body figure.diagram { margin: 1.6rem 0 1.8rem; }
+.post-body figure.diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: .55rem; background: #f7f4ed; }
+.post-body figure.diagram figcaption { margin-top: .55rem; font-family: var(--sans); font-size: .82rem; color: var(--ink-soft); line-height: 1.45; }
