@@ -349,4 +349,5 @@ sup.cite a:hover { text-decoration: underline; }
 .post-body figure.diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: .55rem; background: #f7f4ed; }
 .post-body figure.diagram figcaption { margin-top: .55rem; font-family: var(--sans); font-size: .82rem; color: var(--ink-soft); line-height: 1.45; }
 
-.intro-strip .closed-note { grid-column: 1 / -1; margin: .25rem 0 0; font-family: var(--sans); font-weight: 700; color: var(--ink); }
+.intro-strip .closed-note { grid-column: 1 / -1; margin: .25rem 0 0; font-family: var(--sans); font-size: .82rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--deep); }
+@media (prefers-color-scheme: dark) { .intro-strip .closed-note { color: var(--accent); } }
