@@ -7,7 +7,7 @@ permalink: /about/
 
 # About Daily Deep Dive
 
-Daily Deep Dive (3D) is about a 20-minute read, published Monday through Saturday mornings (closed on Sundays). The goal is to build real knowledge of the industries and businesses that power the world: how their products and systems actually work, and, along the way, why they matter.
+Daily Deep Dive (3D) is about a 20-minute read, published Monday through Saturday mornings (closed on Sundays). The goal is to build real knowledge of the industries and businesses that power the world, how their products and systems actually work, and along the way, why they matter.
 
 ## What's in each briefing
 
