@@ -1,6 +1,6 @@
 ---
 title: "How a chip turns the real world into numbers, and Analog Devices' fiscal Q4 2026"
-date: 2026-11-30 07:00:00 -0500
+date: 2026-11-30 04:30:00 -0500
 covering: "Sunday, Nov. 29"
 summary: "U.S. markets were closed after Friday's shortened session, in which the S&P 500 rose 1.60%; stock futures were higher Sunday night, OPEC+ put off its decision on 2027 output, and Spain's Popular Party and Vox won a combined majority in a general election. When diving deep, learn about how a chip turns smooth real-world signals like sound into numbers by taking regular snapshots and measuring each one, for example by weighing it like a balance scale, from Alec Reeves's 1937 re-invention of pulse code modulation to Analog Devices' converters today."
 description: "U.S. markets were closed after Friday's shortened session, in which the S&P 500 rose 1.60%; stock futures were higher Sunday night, OPEC+ put off its decision on 2027 output, and Spain's Popular Party and Vox won a combined majority in a general election. When diving deep, learn about how a chip turns smooth real-world signals like sound into numbers by taking regular snapshots and measuring each one, for example by weighing it like a balance scale, from Alec Reeves's 1937 re-invention of pulse code modulation to Analog Devices' converters today."
