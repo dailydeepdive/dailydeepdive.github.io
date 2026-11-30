@@ -9,6 +9,8 @@ description: >-
 author: Josh
 lang: en-US
 timezone: America/New_York
+# Show posts as soon as they are pushed, even if their date is later today.
+future: true
 
 # GitHub Pages address: https://dailydeepdive.github.io
 # If you add a custom domain later, set url to it (baseurl stays "").
