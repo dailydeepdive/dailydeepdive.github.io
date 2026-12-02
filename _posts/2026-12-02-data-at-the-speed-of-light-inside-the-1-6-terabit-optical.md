@@ -53,9 +53,19 @@ Closes for Tuesday, Dec. 1, 2026; changes are versus Monday's close.
         - **Stock (regular session, before the report):** previous close $216.20; opened at $212.38 (-1.8%), fell as low as $202.86 and closed at $206.28 (-4.6%)<sup class="cite"><a href="#ref-3" title="Source 3">3</a></sup> (my own arithmetic).
 - **Ahead:** weekly jobless claims on Thursday and the monthly jobs report on Friday, per AP; Nvidia CEO Jensen Huang is due before the Senate Banking Committee on Thursday<sup class="cite"><a href="#ref-13" title="Source 13">13</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Real GDP rose in 2,131 U.S. counties in 2025 and fell in 947, BEA says
+<!-- econ-section refs=48-50 -->
 
-*Due at 8:30 a.m. ET today: GDP by County and Personal Income by County, 2025 (Bureau of Economic Analysis). This section fills in after the release.*
+
+- **GDP by county, 2025 (Bureau of Economic Analysis):** Real GDP increased in 2,131 counties, decreased in 947 and was unchanged in 37 in 2025<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>, versus 2,273 increases, 809 decreases and 24 unchanged in 2024<sup class="cite"><a href="#ref-49" title="Source 49">49</a></sup>.
+    - **Range:** county changes ran from a 127.2% increase in Esmeralda County, NV, to a 32.4% decline in Haskell County, KS, in 2025<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>, versus a 76.6% increase in Carter County, MT, to a 46.3% decline in Baca County, CO, in 2024<sup class="cite"><a href="#ref-49" title="Source 49">49</a></sup>.
+    - **Large counties** (population above 500,000): 136 grew, 12 declined and 2 showed no appreciable change in 2025; San Mateo County, CA, had the highest growth at 12.5% and Prince George's County, MD, the lowest at -1.2%<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>.
+    - **Size:** in 2025, the largest county economy was New York County, NY, at $873.6 billion in real GDP (2017 chained dollars), and the smallest was Issaquena County, MS, at $14.4 million<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>.
+- **Personal income by county, 2025:** Personal income, in current dollars, increased in 3,087 counties and decreased in 28 in 2025<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>, versus 2,768 increases, 331 decreases and 7 unchanged in 2024<sup class="cite"><a href="#ref-49" title="Source 49">49</a></sup>. In 2025, changes ran from a 49.5% increase in Cochran County, TX, to a 16.9% decline in Haskell County, KS; Los Angeles County, CA, had the highest total at $853.2 billion<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>.
+- **Why it matters:**
+    - BEA describes county GDP as the value of goods and services produced within a county, less the goods and services used in production, and personal income as income received by individuals in a county from all sources before taxes, excluding capital gains and losses<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>.
+    - BEA's comparison sheet shows GDP includes corporate income and taxes on production and imports less subsidies, and is counted by place of work, while personal income includes dividends, interest and transfer receipts such as Social Security and Medicare and is counted by place of residence<sup class="cite"><a href="#ref-50" title="Source 50">50</a></sup>. Our read: part of the gap between counties with rising personal income (3,087) and rising real GDP (2,131) in 2025 may reflect that personal income is in current dollars while real GDP is adjusted for inflation; the coverage differences above could also play a part. The release does not make either link.
+    - With this release, BEA revised county GDP for 2013 through 2024 and county personal income for 2009 through 2024, aligning them with the national and state accounts, and published per capita personal income for 2025<sup class="cite"><a href="#ref-48" title="Source 48">48</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -313,6 +323,9 @@ Marvell's fiscal Q3 2027 (August to October 2026) revenue was a record $3.155 bi
 <li id="ref-45"><a href="https://www.hpcwire.com/2026/09/15/ai-interconnect-at-scale-where-copper-ends-and-optical-begins/" rel="noopener">AI Interconnect at Scale: Where Copper Ends and Optical Begins</a> <span class="pub">— HPCwire (Marc Loinaz), Sept. 15, 2026</span></li>
 <li id="ref-46"><a href="https://spectrum.ieee.org/co-packaged-optics" rel="noopener">A Crucial Optical Technology Has Finally Arrived</a> <span class="pub">— IEEE Spectrum (Samuel K. Moore), Mar. 25, 2025</span></li>
 <li id="ref-47"><a href="https://www.ofcconference.org/news-media/exhibitor-news/blog-acacia-samples-1-6t-pam4-dsp-for-scaling-ai-architectures/" rel="noopener">Blog: Acacia Samples 1.6T PAM4 DSP for Scaling AI Architectures (page lists OFC 2027 dates)</a> <span class="pub">— OFC Conference, Mar. 11, 2026</span></li>
+<li id="ref-48"><a href="https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025" rel="noopener">GDP by County and Personal Income by County, 2025</a> <span class="pub">— U.S. Bureau of Economic Analysis, Dec. 2, 2026</span></li>
+<li id="ref-49"><a href="https://www.bea.gov/news/2026/gross-domestic-product-county-and-personal-income-county-2024" rel="noopener">Gross Domestic Product by County and Personal Income by County, 2024</a> <span class="pub">— U.S. Bureau of Economic Analysis, Feb. 5, 2026</span></li>
+<li id="ref-50"><a href="https://www.bea.gov/sites/default/files/2019-11/comparing-county-gdp-to-personal-income.pdf" rel="noopener">Comparing County GDP to Personal Income</a> <span class="pub">— U.S. Bureau of Economic Analysis, Nov. 2019</span></li>
 </ol>
 
 ### Notes on the data
@@ -328,5 +341,11 @@ Marvell's fiscal Q3 2027 (August to October 2026) revenue was a record $3.155 bi
 - **Deep dive:** company product claims (Nvidia, Broadcom, Marvell, Lumentum) are as the companies state them. The symbol rate, symbol length, distance per symbol and the 0.6% power figure for a 22-decibel loss are my own arithmetic from the cited figures. Diagrams are drawn from figures in the text; the PAM4 drawing is an illustration with a simple level-to-bit mapping.
 - **General background (not tied to a cited page):** how training spreads work across processors; that copper wires lose signal at high speeds and that a simple laser link flashes on for a one and off for a zero; the stadium and garden-hose analogy; that a signal's sharp edges smear as it crosses a circuit board; that a pluggable module can be replaced at the front panel; that cuprates are among the highest-temperature superconductors; what a photodiode and transimpedance amplifier do; how a DSP equalizes and re-times a signal; that every 10 decibels is a factor of ten in power; that light in glass travels at about two-thirds of its vacuum speed; that a baud is one symbol per second; that superconductors carry current with zero resistance; that eukaryotes include plants and animals.
 - **Connectors used:** Financial Modeling Prep, Alpha Vantage and PubMed; SEC filings and Treasury and BLS data were read directly from those agencies' sites.
+
+<!-- econ-notes -->
+- The county GDP and personal income figures come from BEA's news releases: 2025 from the Dec. 2, 2026 release and 2024 from the Feb. 5, 2026 release. Real GDP is in 2017 chained dollars and personal income in current dollars, as BEA reports them.
+- The 2024 comparison figures are as first published in February 2026. BEA's Dec. 2 release revised county GDP for 2013 through 2024 and county personal income for 2009 through 2024, so the 2024 counts shown here predate that revision.
+- "No appreciable change" is BEA's own category in its table of large, medium and small counties.
+<!-- /econ-notes -->
 
 </section>
