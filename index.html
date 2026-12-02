@@ -31,7 +31,7 @@ title: Daily Deep Dive (3D)
 <section class="wrap recent">
   <h2 class="section-label">Recent briefings</h2>
   <ul class="post-list">
-    {% for post in site.posts offset: 1 limit: 14 %}
+    {% for post in site.posts offset: 1 limit: 6 %}
     <li>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
       <div>
@@ -44,5 +44,5 @@ title: Daily Deep Dive (3D)
     <li class="empty">Past briefings will appear here as they're published.</li>
     {% endfor %}
   </ul>
-  {% if site.posts.size > 15 %}<p><a href="{{ '/archive/' | relative_url }}">See the full archive &rarr;</a></p>{% endif %}
+  {% if site.posts.size > 7 %}<p><a href="{{ '/archive/' | relative_url }}">See the full archive &rarr;</a></p>{% endif %}
 </section>
