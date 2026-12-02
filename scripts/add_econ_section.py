@@ -3,6 +3,7 @@
 
 Usage:
   python3 scripts/add_econ_section.py POST.md ECON.md [--dry-run]
+  python3 scripts/add_econ_section.py POST.md --remove-placeholder [--dry-run]
 
 POST.md is a post in _posts/ made by convert_briefing.py. The morning briefing
 leaves a placeholder in its Markets section: a "### Economic data ..." heading
@@ -10,6 +11,12 @@ and a line saying the section fills in after the release. This script replaces
 that heading and everything after it, up to the next "## " heading, with the
 new section. If there is no placeholder, the section goes just before
 "## Politics and world".
+
+--remove-placeholder (no ECON.md): when no 8:30 figure survived the check, delete
+the unfilled "### Economic data ..." placeholder section entirely (its heading and
+italic line, up to the next "## " heading) and change nothing else. It refuses to
+touch a section that was already filled in or that holds anything but italic lines,
+and it does nothing (exit 0) when there is no placeholder, so it is safe to re-run.
 
 ECON.md is plain Markdown in three parts:
 
@@ -69,15 +76,50 @@ def parse_econ(text):
     return body, refs, notes
 
 
+def remove_placeholder(post_path, post, dry_run):
+    """Delete an unfilled "### Economic data" placeholder section and nothing else."""
+    if MARKER_RE.search(post):
+        sys.exit("The economic-data section is already filled in; --remove-placeholder only removes an unfilled placeholder")
+    lines = post.split("\n")
+    head_i = next((i for i, l in enumerate(lines) if l.startswith("### Economic data")), None)
+    if head_i is None:
+        print("No economic-data placeholder found; nothing to remove.", file=sys.stderr)
+        out = post
+    else:
+        end_i = next((i for i in range(head_i + 1, len(lines)) if lines[i].startswith("## ")), None)
+        if end_i is None:
+            sys.exit("Could not find the heading after the economic-data placeholder")
+        body = [l.strip() for l in lines[head_i + 1:end_i] if l.strip()]
+        if any(not (l.startswith("*") and l.endswith("*")) for l in body):
+            sys.exit("The section under the heading holds more than italic placeholder lines; not removing it")
+        del lines[head_i:end_i]
+        out = "\n".join(lines)
+    if dry_run:
+        print(out)
+    else:
+        if out != post:
+            post_path.write_text(out, encoding="utf-8")
+        print(post_path)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("post")
-    ap.add_argument("econ")
+    ap.add_argument("econ", nargs="?", help="the section file (omit with --remove-placeholder)")
+    ap.add_argument("--remove-placeholder", action="store_true",
+                    help="delete the unfilled economic-data placeholder section entirely (nothing survived the check)")
     ap.add_argument("--dry-run", action="store_true", help="print the result instead of writing it")
     args = ap.parse_args()
 
     post_path = pathlib.Path(args.post)
     post = post_path.read_text(encoding="utf-8")
+    if args.remove_placeholder:
+        if args.econ:
+            sys.exit("--remove-placeholder takes no ECON.md")
+        remove_placeholder(post_path, post, args.dry_run)
+        return
+    if not args.econ:
+        sys.exit("ECON.md is required (or use --remove-placeholder)")
     body, refs, notes = parse_econ(pathlib.Path(args.econ).read_text(encoding="utf-8"))
 
     prev = MARKER_RE.search(post)
