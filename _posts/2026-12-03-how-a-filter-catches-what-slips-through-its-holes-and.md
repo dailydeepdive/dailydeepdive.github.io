@@ -52,9 +52,19 @@ Closes for Wednesday, Dec. 2, 2026; changes are versus Tuesday's close.
         - **Stock:** in the regular session before the report, it went from $299.72 to $298.75 (-0.3%, my own arithmetic)<sup class="cite"><a href="#ref-3" title="Source 3">3</a></sup>; after hours it was up 7.07% at 6:04 p.m. ET, per Stock Titan<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>.
 - **Ahead:** the Labor Department's weekly jobless claims come out Thursday at 8:30 a.m. ET (below), the government's November jobs report on Friday, Dec. 4<sup class="cite"><a href="#ref-12" title="Source 12">12</a></sup>, and the Fed's meeting on Dec. 8-9<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Initial jobless claims fall to 181,000 in Thanksgiving week
+<!-- econ-section refs=44-47 -->
 
-*Due at 8:30 a.m. ET today: Weekly jobless claims (Labor Department). This section fills in after the release.*
+
+- **Initial jobless claims: 181,000** (seasonally adjusted, week ended Nov. 28), down 10,000 from a revised 191,000 for the week ended Nov. 21<sup class="cite"><a href="#ref-44" title="Source 44">44</a>,<a href="#ref-45" title="Source 45">45</a></sup>. Economists polled by Reuters had forecast 195,000<sup class="cite"><a href="#ref-44" title="Source 44">44</a></sup>, and economists polled by LSEG predicted 195,000<sup class="cite"><a href="#ref-45" title="Source 45">45</a></sup>. Fox Business described the level as the lowest since 1969<sup class="cite"><a href="#ref-45" title="Source 45">45</a></sup>.
+  - Continuing claims rose 44,000 to 1.730 million in the week ended Nov. 21<sup class="cite"><a href="#ref-44" title="Source 44">44</a></sup>.
+
+**Why it matters**
+
+- Fox Business reported that the Thanksgiving holiday may have exaggerated the decline<sup class="cite"><a href="#ref-45" title="Source 45">45</a></sup>; Reuters noted that claims can be volatile around public holidays<sup class="cite"><a href="#ref-44" title="Source 44">44</a></sup>.
+- The November jobs report is due the day after the claims release<sup class="cite"><a href="#ref-45" title="Source 45">45</a></sup>. A Reuters survey of economists projected that nonfarm payrolls rose by 90,000 in November, after 165,000 in October<sup class="cite"><a href="#ref-44" title="Source 44">44</a></sup>.
+- The Fed's next meeting is Dec. 8-9<sup class="cite"><a href="#ref-46" title="Source 46">46</a></sup>. AP wrote on Dec. 2 that expectations are high that the Fed will resume its interest-rate hikes next week<sup class="cite"><a href="#ref-47" title="Source 47">47</a></sup>, and Oxford Economics' Matthew Martin expects a 25-basis-point hike at the December meeting<sup class="cite"><a href="#ref-45" title="Source 45">45</a></sup>.
+- Our read: one holiday-affected week is thin evidence, and the November payrolls report and the next few weekly claims readings could show whether a low level of claims persists.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -329,6 +339,10 @@ Source: Donaldson's release<sup class="cite"><a href="#ref-20" title="Source 20"
 <li id="ref-41"><a href="https://www.supremecourt.gov/DocketPDF/26/26-298/433012/20261117134409216_2026-11-17%20Brief%20in%20Opposition%20-%2026-277%20and%2026-298.pdf" rel="noopener">Brief in Opposition, Nos. 26-277 and 26-298 (health, environmental and community groups)</a> <span class="pub">— filed in the Supreme Court of the United States, Nov. 17, 2026</span></li>
 <li id="ref-42">Your Call: Forecast Log <span class="pub">— the author's running log of Your Call predictions and scores</span></li>
 <li id="ref-43"><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-277.html" rel="noopener">Docket No. 26-277: Kentucky, et al. v. Environmental Protection Agency, et al.</a> <span class="pub">— Supreme Court of the United States, retrieved Dec. 3, 2026</span></li>
+<li id="ref-44"><a href="https://kfgo.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/" rel="noopener">US weekly jobless claims drop to more than 57-year low</a> <span class="pub">— Reuters (Lucia Mutikani), via KFGO, Dec. 3, 2026</span></li>
+<li id="ref-45"><a href="https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969" rel="noopener">Jobless claims plunge to lowest level since 1969</a> <span class="pub">— Fox Business (Eric Revell), Dec. 3, 2026</span></li>
+<li id="ref-46"><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" rel="noopener">FOMC calendars</a> <span class="pub">— Federal Reserve Board, accessed Dec. 3, 2026</span></li>
+<li id="ref-47"><a href="https://thebusinessjournal.com/wall-street-nvidia-stock-decline-market-update/" rel="noopener">Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check</a> <span class="pub">— AP (Stan Choe), via The Business Journal, Dec. 2, 2026</span></li>
 </ol>
 
 ### Notes on the data
@@ -343,5 +357,12 @@ Source: Donaldson's release<sup class="cite"><a href="#ref-20" title="Source 20"
 - Deep-dive arithmetic: 0.03% of 1,000,000 = 300 particles; the layer illustration uses an invented 90% capture per layer; 70 micrometers / 0.25 micrometers ≈ 280; Macy's prior-year selling, general and administrative ratio = 42.5% - 1.3 points = 41.2%.
 - General background (not tied to a cited page): the forest analogy; that air bends around each fiber and whether a particle sticks depends on how it moves; that a particle touching a fiber generally stays on it; that heavier particles and faster air strengthen impaction and finer, closely packed fibers raise interception; that the tiniest particles are the most restless; that big engine dust is the easiest to stop; that a diesel engine breathes large volumes of air and intake dust acts like sandpaper on pistons and cylinder walls; that fuel filtration must remove water as well as dirt; the definition of electrospinning; that more filter layers add airflow resistance and fan energy; that not every home system can push air through a very dense filter; that dust loading raises a filter's resistance; that a filter can perform differently at another airflow, which is why ratings come with test conditions; that fiber filters catch particles, not gases; that many injectable drugs cannot be heat-sterilized; the Supreme Court's sequence of distribution, conference and orders list; that weekly jobless claims come out Thursdays at 8:30 a.m. ET; and the definition of photothermal therapy.
 - Connectors used: FMP and Alpha Vantage (market data), Edgar/SEC (company filings, read from www.sec.gov), PubMed (quick-hit papers), and Hanging Context (story leads only).
+
+<!-- econ-notes -->
+- Initial claims (181,000, week ended Nov. 28) and the revised 191,000 for the week ended Nov. 21 come from the Labor Department series as carried by FMP's initialClaims indicator, and match Fox Business (and Reuters for the 181,000).
+- The 195,000 forecast is as reported by Reuters (economists polled by Reuters) and Fox Business (economists polled by LSEG); the two surveys gave the same figure.
+- The 10,000 decline and the 44,000 rise are as stated in the cited articles; no computed changes appear in this section.
+- Claims figures are seasonally adjusted.
+<!-- /econ-notes -->
 
 </section>
