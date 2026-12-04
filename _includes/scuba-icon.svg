@@ -1,0 +1,18 @@
+<svg class="dive-mask scuba-icon" viewBox="0 0 56 48" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 17 H1.5 M35 17 H33" opacity=".55"/>
+    <path d="M9 8 H28 Q33 8 33 13 V20 Q33 26 27 26 H22.5 L20.5 23 H15.5 L13.5 26 H9 Q3.5 26 3.5 20 V13 Q3.5 8 9 8 Z"/>
+    <path class="lens" d="M8.5 11.5 H28 Q29.5 11.5 29.5 13 V19.5 Q29.5 22.5 26.5 22.5 H23.5 L21.5 19.5 H14.5 L12.5 22.5 H9.5 Q7 22.5 7 20 V13 Q7 11.5 8.5 11.5 Z" stroke-width="1.5"/>
+    <circle cx="18" cy="35" r="5.2"/>
+    <path d="M15.5 35 H20.5" stroke-width="1.6"/>
+    <path d="M23.2 35.5 Q33 37 37 28 Q40 18 41.5 13"/>
+    <rect x="40" y="13" width="12" height="32" rx="5.5"/>
+    <path d="M43.5 13 V9.5 H48.5 V13 M46 9.5 V7" stroke-width="2"/>
+    <path d="M40 22 H52" stroke-width="1.4" opacity=".6"/>
+  </g>
+  <g fill="currentColor" class="mask-bubbles">
+    <circle cx="10" cy="38.5" r="1.6"/>
+    <circle cx="6.5" cy="34" r="1.1"/>
+    <circle cx="8.6" cy="30.3" r=".8"/>
+  </g>
+</svg>

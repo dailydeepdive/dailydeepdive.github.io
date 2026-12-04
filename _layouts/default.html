@@ -14,7 +14,7 @@
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
-        <span class="mark">{% include dive-mask.svg %}</span>
+        <span class="mark">{% include scuba-icon.svg %}</span>
         <span class="brand-text">
           <span class="brand-name">{{ site.title }}</span>
           <span class="brand-tag">{{ site.tagline }}</span>
@@ -41,6 +41,18 @@
       <p class="fine">&copy; {{ 'now' | date: '%Y' }} {{ site.author }} &middot; Sources are credited on every post</p>
     </div>
   </footer>
+  <script>
+    /* Open the Snorkel box when a link jumps to it (#snorkel) */
+    (function () {
+      function openTarget() {
+        var id = decodeURIComponent(location.hash.slice(1));
+        var el = id && document.getElementById(id);
+        if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView(); }
+      }
+      window.addEventListener("hashchange", openTarget);
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", openTarget); else openTarget();
+    })();
+  </script>
   {% if site.poll_api and site.poll_api != "" %}<script src="{{ '/assets/js/poll.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
 </body>
 </html>

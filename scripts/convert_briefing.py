@@ -106,6 +106,12 @@ def deep_dive_minutes(md_lines):
     return max(1, round(len(dd.split()) / 230))
 
 
+def snorkel_minutes(md_lines):
+    """Reading time of the Snorkel at 230 words a minute, rounded, at least 1."""
+    text = re.sub(r"[*_#>]", " ", "\n".join(md_lines))
+    return max(1, round(len(text.split()) / 230))
+
+
 def convert_body(lines, posts_dir):
     out, sections = [], []
     title = None
@@ -315,8 +321,6 @@ def main():
     fm = [x for x in fm if x is not None]
     for s in sections:
         fm.append(f"  - {{ label: {yaml_str(s['label'])}, id: {s['id']}" + (", deep: true" if s["deep"] else "") + " }")
-    fm.append("---")
-
     if args.snorkel:
         sn = pathlib.Path(args.snorkel).read_text(encoding="utf-8").strip().splitlines()
         while sn and (not sn[0].strip() or sn[0].lstrip().startswith("#")):
@@ -326,11 +330,16 @@ def main():
         slot = '<div class="dd-nav-slot"></div>'
         if slot not in body:
             sys.exit("No deep-dive navigator slot found; is there a '## Deep dive: ...' heading?")
+        sn_minutes = snorkel_minutes(sn)
         at = body.index(slot) + 1
-        block = ["", '<details class="dd-collapse dd-snorkel" markdown="1">',
-                 "<summary>Short on time? Snorkel: the 3-minute version (tap to open)</summary>", ""]
+        # id="snorkel" is the target of the "Snorkel" buttons on the home page, the post
+        # lists and the post's "In this issue" list; the layout opens the box on arrival.
+        block = ["", '<details id="snorkel" class="dd-collapse dd-snorkel" markdown="1">',
+                 f"<summary>Short on time? Snorkel: the {sn_minutes}-minute version (tap to open)</summary>", ""]
         block += [cites(PRIVATE_LINK.sub(r"\1", l)) for l in sn] + ["", "</details>", ""]
         body[at:at] = block
+        fm.insert(fm.index("sections:"), f"snorkel_minutes: {sn_minutes}")
+    fm.append("---")
 
     tail = ["", '<section class="references" markdown="1">', "", "## References", "{: #references}", "",
             '<ol class="refs">'] + refs + ["</ol>", ""]

@@ -14,7 +14,8 @@ title: Daily Deep Dive (3D)
   {% assign full_minutes = latest.content | split: 'class="references"' | first | strip_html | number_of_words | plus: 115 | divided_by: 230 | at_least: 1 %}
   <div class="hero-actions">
     <a class="button brief-card" href="{{ latest.url | relative_url }}"><span class="mark brief-mark">{% include news-icon.svg %}</span><span>Read full briefing &rarr; <span class="btn-time">({{ full_minutes }} min read)</span></span></a>
-    {% if latest.content contains 'id="deep-dive"' %}<a class="dive-card" href="{{ latest.url | relative_url }}#deep-dive"><span class="mark">{% include dive-mask.svg %}</span><span class="dive-text"><span class="dive-main">Dive straight in &darr; <span class="dd-time">({{ dd_minutes }} min read)</span></span><span class="dive-note">Jumps past the market and news recap to the heart of the briefing: today's deep dive.</span></span></a>{% endif %}
+    {% if latest.content contains 'id="deep-dive"' %}<a class="dive-card" href="{{ latest.url | relative_url }}#deep-dive"><span class="mark">{% include scuba-icon.svg %}</span><span class="dive-text"><span class="dive-main">Dive straight in &darr; <span class="dd-time">({{ dd_minutes }} min read)</span></span><span class="dive-note">Jumps past the market and news recap to the heart of the briefing: today's deep dive.</span></span></a>{% endif %}
+    {% if latest.snorkel_minutes %}<a class="dive-card snorkel-card" href="{{ latest.url | relative_url }}#snorkel"><span class="mark">{% include dive-mask.svg %}</span><span class="dive-text"><span class="dive-main">Snorkel &darr; <span class="dd-time">({{ latest.snorkel_minutes }} min read)</span></span><span class="dive-note">Short on time? The same deep dive in a short, simple version.</span></span></a>{% endif %}
   </div>
   {% else %}
   <h1 class="hero-title">The first briefing is on its way.</h1>

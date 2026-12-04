@@ -363,3 +363,19 @@ details.dd-notes { font-size: .95em; }
 details.dd-snorkel { background: var(--accent-soft); border-color: var(--accent); }
 details.dd-snorkel > summary { color: var(--deep); }
 @media (prefers-color-scheme: dark) { details.dd-snorkel > summary { color: var(--accent); } }
+
+/* Snorkel buttons (Dec 4, 2026): shallow-water turquoise, the goggles-and-snorkel icon; "Dive straight in" uses the scuba icon */
+.snorkel-card {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cpath d='M0 6 Q7 2 14 6 T28 6' fill='none' stroke='%23ffffff' stroke-opacity='.14' stroke-width='1.2'/%3E%3C/svg%3E") repeat,
+    linear-gradient(135deg, #3aa9a6 0%, #1f8b95 50%, #146f7d 100%);
+}
+.chip-snorkel {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cpath d='M0 6 Q7 2 14 6 T28 6' fill='none' stroke='%23ffffff' stroke-opacity='.14' stroke-width='1.2'/%3E%3C/svg%3E") repeat,
+    linear-gradient(135deg, #3aa9a6 0%, #1f8b95 50%, #146f7d 100%);
+}
+.chip-snorkel:hover .mask-bubbles { animation: bubble-pop 1.2s ease-out; }
+@media (prefers-color-scheme: dark) { .chip-snorkel { box-shadow: inset 0 0 0 1px rgba(95,184,214,.35); } }
+@media (prefers-reduced-motion: reduce) { .chip-snorkel:hover .mask-bubbles { animation: none; } }
+details#snorkel { scroll-margin-top: 1rem; }

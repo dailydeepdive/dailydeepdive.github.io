@@ -27,6 +27,7 @@ layout: default
     <ol>
       {% for s in page.sections %}
       <li{% if s.deep %} class="deep-item"{% endif %}><a href="#{{ s.id }}"{% if s.deep %} class="deep"{% endif %}>{{ s.label }}{% if s.deep and has_dd %}<span class="dd-time">({{ dd_minutes }} min read)</span>{% endif %}</a></li>
+      {% if s.deep and page.snorkel_minutes %}<li class="deep-item"><a href="#snorkel" class="deep">Snorkel<span class="dd-time">({{ page.snorkel_minutes }} min read)</span></a></li>{% endif %}
       {% endfor %}
     </ol>
   </nav>
