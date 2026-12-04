@@ -182,6 +182,12 @@ def main():
         sec_end = out.rfind("</section>")
         if sec_end < 0:
             sys.exit("Could not find the end of the references section")
+        # Posts from Dec 4, 2026 on keep their notes in a collapsible block: add inside it.
+        det = out.rfind('<details class="dd-collapse dd-notes"', 0, sec_end)
+        if det >= 0:
+            det_end = out.find("</details>", det)
+            if 0 <= det_end < sec_end:
+                sec_end = det_end
         block = "\n".join(no_liquid(cites(renumber(n))) for n in notes)
         out = (out[:sec_end].rstrip("\n") + "\n\n" + NOTES_START + "\n" + block + "\n" + NOTES_END
                + "\n\n" + out[sec_end:])

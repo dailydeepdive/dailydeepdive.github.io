@@ -351,3 +351,12 @@ sup.cite a:hover { text-decoration: underline; }
 
 .intro-strip .closed-note { grid-column: 1 / -1; margin: .25rem 0 0; font-family: var(--sans); font-size: .82rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--deep); }
 @media (prefers-color-scheme: dark) { .intro-strip .closed-note { color: var(--accent); } }
+
+/* Collapsible sections: Spaced repetition and Notes on the data (Dec 4, 2026) */
+details.dd-collapse { margin: .75rem 0 1.5rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--paper-2); padding: 0 1rem; }
+details.dd-collapse > summary { cursor: pointer; list-style: none; padding: .7rem 0; font-family: var(--sans); font-size: .9rem; font-weight: 600; color: var(--accent); }
+details.dd-collapse > summary::-webkit-details-marker { display: none; }
+details.dd-collapse > summary::before { content: "▸"; display: inline-block; width: 1.1em; transition: transform .15s ease; }
+details.dd-collapse[open] > summary::before { transform: rotate(90deg); }
+details.dd-collapse[open] { padding-bottom: .5rem; }
+details.dd-notes { font-size: .95em; }

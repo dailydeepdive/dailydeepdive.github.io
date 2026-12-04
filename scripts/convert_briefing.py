@@ -13,6 +13,8 @@ What it does:
   - puts the References tab (and its notes) at the bottom of the post
   - removes private claude.ai links and the "reply in this chat" line,
     and links earlier briefings to their posts on this site when they exist
+  - folds "Spaced repetition" and "Notes on the data" into collapsible
+    <details class="dd-collapse"> blocks (Josh, Dec 4 2026)
 Standard library only, so it runs anywhere Python 3 does.
 """
 import argparse
@@ -104,6 +106,7 @@ def convert_body(lines, posts_dir):
     out, sections = [], []
     title = None
     in_your_call = False
+    in_collapse = False  # inside the collapsible Spaced repetition block
     i = 0
     while i < len(lines):
         line = lines[i]
@@ -113,6 +116,9 @@ def convert_body(lines, posts_dir):
             if in_your_call:
                 out += ["", "</div>", ""]
                 in_your_call = False
+            if in_collapse:
+                out += ["", "</details>", ""]
+                in_collapse = False
             heading = line[3:].strip()
             key = heading.split(":")[0].strip().lower()
             sid = SECTION_IDS.get(key, slugify(heading))
@@ -123,6 +129,11 @@ def convert_body(lines, posts_dir):
             else:
                 sections.append({"label": heading.split(":")[0].strip(), "id": sid, "deep": False})
                 out += [f"## {heading}", "{: #" + sid + "}"]
+                if key == "spaced repetition":
+                    # Collapsible so readers can skip it (Josh, Dec 4 2026).
+                    out += ["", '<details class="dd-collapse" markdown="1">',
+                            "<summary>Review two earlier deep dives (tap to open)</summary>", ""]
+                    in_collapse = True
             i += 1
             continue
 
@@ -172,6 +183,8 @@ def convert_body(lines, posts_dir):
 
     if in_your_call:
         out += ["", "</div>"]
+    if in_collapse:
+        out += ["", "</details>"]
     return out, sections, title
 
 
@@ -302,7 +315,9 @@ def main():
     tail = ["", '<section class="references" markdown="1">', "", "## References", "{: #references}", "",
             '<ol class="refs">'] + refs + ["</ol>", ""]
     if notes:
-        tail += ["### Notes on the data", ""] + notes + [""]
+        # Collapsible (Josh, Dec 4 2026); add_econ_section.py inserts its notes before </details>.
+        tail += ['<details class="dd-collapse dd-notes" markdown="1">',
+                 "<summary>Notes on the data</summary>", ""] + notes + ["", "</details>", ""]
     tail += ["</section>", ""]
 
     content = "\n".join(fm) + "\n\n" + no_liquid("\n".join(body).strip()) + "\n" + "\n".join(tail)
