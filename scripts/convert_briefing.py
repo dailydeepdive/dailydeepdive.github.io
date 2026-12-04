@@ -15,6 +15,10 @@ What it does:
     and links earlier briefings to their posts on this site when they exist
   - folds "Spaced repetition" and "Notes on the data" into collapsible
     <details class="dd-collapse"> blocks (Josh, Dec 4 2026)
+  - with --snorkel FILE, puts the Snorkel (the short, simple version of the
+    deep dive) in a collapsible block under the deep-dive navigator, above the
+    deep dive's first paragraph (Josh, Dec 4 2026); it does not count toward
+    the deep dive's reading time
 Standard library only, so it runs anywhere Python 3 does.
 """
 import argparse
@@ -244,6 +248,7 @@ def main():
     ap.add_argument("references")
     ap.add_argument("--field", default="", help="Field of the deep dive, e.g. 'Technology'")
     ap.add_argument("--posts", default=str(pathlib.Path(__file__).resolve().parent.parent / "_posts"))
+    ap.add_argument("--snorkel", default="", help="Markdown file with the Snorkel (short version of the deep dive)")
     args = ap.parse_args()
 
     posts_dir = pathlib.Path(args.posts)
@@ -311,6 +316,21 @@ def main():
     for s in sections:
         fm.append(f"  - {{ label: {yaml_str(s['label'])}, id: {s['id']}" + (", deep: true" if s["deep"] else "") + " }")
     fm.append("---")
+
+    if args.snorkel:
+        sn = pathlib.Path(args.snorkel).read_text(encoding="utf-8").strip().splitlines()
+        while sn and (not sn[0].strip() or sn[0].lstrip().startswith("#")):
+            sn = sn[1:]  # drop a leading "### Snorkel" heading or blank lines
+        if not sn:
+            sys.exit("The --snorkel file is empty.")
+        slot = '<div class="dd-nav-slot"></div>'
+        if slot not in body:
+            sys.exit("No deep-dive navigator slot found; is there a '## Deep dive: ...' heading?")
+        at = body.index(slot) + 1
+        block = ["", '<details class="dd-collapse dd-snorkel" markdown="1">',
+                 "<summary>Short on time? Snorkel: the 3-minute version (tap to open)</summary>", ""]
+        block += [cites(PRIVATE_LINK.sub(r"\1", l)) for l in sn] + ["", "</details>", ""]
+        body[at:at] = block
 
     tail = ["", '<section class="references" markdown="1">', "", "## References", "{: #references}", "",
             '<ol class="refs">'] + refs + ["</ol>", ""]

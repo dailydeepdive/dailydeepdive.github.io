@@ -360,3 +360,6 @@ details.dd-collapse > summary::before { content: "▸"; display: inline-block; w
 details.dd-collapse[open] > summary::before { transform: rotate(90deg); }
 details.dd-collapse[open] { padding-bottom: .5rem; }
 details.dd-notes { font-size: .95em; }
+details.dd-snorkel { background: var(--accent-soft); border-color: var(--accent); }
+details.dd-snorkel > summary { color: var(--deep); }
+@media (prefers-color-scheme: dark) { details.dd-snorkel > summary { color: var(--accent); } }
