@@ -153,7 +153,7 @@ On Thursday, bitcoin fell 10.3%. Bitcoin's ownership rests on a kind of digital 
 
 **Why the quantum trick does not seem to help.** Today's locks turn into a hunt for a repeating pattern, and that is the job a quantum computer does well. The new locks hide their secret under small random errors instead. The researcher who introduced the idea wrote that for this puzzle, "even quantum algorithms don't seem to help." Decades of attempts to break locks like these with ordinary computers have failed, but no one has proven the puzzle is hard.
 
-**IBM's part.** IBM builds quantum computers. Its researchers helped write two of the three new standards. It also sells software and consulting to help companies switch.
+**IBM's part.** IBM builds quantum computers. IBM says its researchers helped develop two of the three new standards. It also sells software and consulting to help companies switch.
 
 **Why it matters.** Cloudflare says 73% of human traffic reaching its network was already protected by post-quantum encryption as of Dec. 1. Our read, which is an opinion: the work now appears to be a race to swap the old locks for new ones before a big enough quantum machine exists, while experts keep testing whether the new locks hold.
 
