@@ -1,5 +1,5 @@
 {%- assign pa_post = include.post -%}
-{%- assign pa_full = pa_post.content | split: 'class="references"' | first | strip_html | number_of_words | plus: 115 | divided_by: 230 | at_least: 1 -%}
+{%- include brief-words.html html=pa_post.content -%}{%- assign pa_full = brief_words | plus: 115 | divided_by: 230 | at_least: 1 -%}
 {%- assign pa_dd = pa_post.content | split: 'id="deep-dive"' | last | split: 'class="references"' | first | strip_html | number_of_words | plus: 115 | divided_by: 230 | at_least: 1 -%}
 {%- if pa_post.deep_minutes -%}{%- assign pa_dd = pa_post.deep_minutes -%}{%- endif -%}
 <div class="post-actions">

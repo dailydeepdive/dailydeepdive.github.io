@@ -1,0 +1,4 @@
+{%- comment -%} Words in a briefing up to the references, leaving out the Snorkel (a short alternate version of the deep dive, not extra reading). Sets brief_words. {%- endcomment -%}
+{%- assign bw_html = include.html | split: 'class="references"' | first -%}
+{%- if bw_html contains 'dd-snorkel' -%}{%- assign bw_sn = bw_html | split: 'dd-snorkel' | last | split: '</details>' | first -%}{%- assign bw_html = bw_html | remove: bw_sn -%}{%- endif -%}
+{%- assign brief_words = bw_html | strip_html | number_of_words -%}
