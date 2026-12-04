@@ -334,7 +334,7 @@ def main():
         at = body.index(slot) + 1
         # id="snorkel" is the target of the "Snorkel" buttons on the home page, the post
         # lists and the post's "In this issue" list; the layout opens the box on arrival.
-        block = ["", '<details id="snorkel" class="dd-collapse dd-snorkel" markdown="1">',
+        block = ["", '<details class="dd-collapse dd-snorkel" id="snorkel" markdown="1">',
                  f"<summary>Short on time? Snorkel: the {sn_minutes}-minute version (tap to open)</summary>", ""]
         block += [cites(PRIVATE_LINK.sub(r"\1", l)) for l in sn] + ["", "</details>", ""]
         body[at:at] = block

@@ -130,7 +130,7 @@ Closes for Thursday, Dec. 3, 2026; changes are versus Wednesday's close.
 
 <div class="dd-nav-slot"></div>
 
-<details id="snorkel" class="dd-collapse dd-snorkel" markdown="1">
+<details class="dd-collapse dd-snorkel" id="snorkel" markdown="1">
 <summary>Short on time? Snorkel: the 3-minute version (tap to open)</summary>
 
 *Every fact here comes from the deep dive below and its sources.*
