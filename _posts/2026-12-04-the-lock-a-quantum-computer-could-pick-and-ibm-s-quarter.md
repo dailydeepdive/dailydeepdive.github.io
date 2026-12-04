@@ -55,9 +55,14 @@ Closes for Thursday, Dec. 3, 2026; changes are versus Wednesday's close.
     - **Salesforce** (reported Wednesday after the close; results in Thursday's briefing): previous close $192.37; opened at $172.44 (-10.4%), fell to $167.88 (-12.7%) and closed at $182.88 (-4.9%): opened sharply lower and recovered more than half the drop<sup class="cite"><a href="#ref-5" title="Source 5">5</a></sup>. AP tied the early drop to a current-quarter profit forecast below expectations<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>.
 - **Ahead:** the Bureau of Labor Statistics releases the November jobs report (Employment Situation) today at 8:30 a.m. ET<sup class="cite"><a href="#ref-14" title="Source 14">14</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Payrolls -6,000 in November; unemployment rate 4.0%
+<!-- econ-section refs=47-50 -->
 
-*Due at 8:30 a.m. ET today: Employment Situation (November 2026). This section fills in after the release.*
+
+- **November jobs report (BLS):** Nonfarm payrolls were essentially unchanged in November at -6,000, versus an expected gain of 90,000 (FactSet, per Morningstar) and versus a revised +144,000 in October<sup class="cite"><a href="#ref-47" title="Source 47">47</a>,<a href="#ref-48" title="Source 48">48</a></sup>. BLS said the November figure followed an average monthly gain of 67,000 over the prior 12 months, and that employment in all major industries showed little or no change<sup class="cite"><a href="#ref-47" title="Source 47">47</a></sup>.
+  - **Unemployment rate:** 4.0% in November, versus 4.1% in October and 4.5% in November 2025<sup class="cite"><a href="#ref-47" title="Source 47">47</a>,<a href="#ref-49" title="Source 49">49</a></sup>.
+  - **Average hourly earnings (private):** up 8 cents, or 0.2%, to $38.10 in November, versus $38.02 in October; up 3.0% over the past 12 months<sup class="cite"><a href="#ref-47" title="Source 47">47</a>,<a href="#ref-50" title="Source 50">50</a></sup>.
+  - **Revisions:** September was revised down by 57,000 to +3,000 and October down by 21,000 to +144,000, leaving the two months combined 78,000 lower than previously reported<sup class="cite"><a href="#ref-47" title="Source 47">47</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -310,6 +315,10 @@ IBM's third quarter of 2026 (reported Oct. 21): revenue of $17.1 billion, up 5% 
 <li id="ref-44"><a href="https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm" rel="noopener">IBM Releases Third-Quarter Results (Form 8-K, Exhibit 99.1)</a> <span class="pub">— IBM via SEC, Oct. 21, 2026</span></li>
 <li id="ref-45"><a href="https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/7z-y5qp-W2Y/m/a11CmUsuBQAJ" rel="noopener">New plan for FN-DSA</a> <span class="pub">— Ray Perlner for the NIST FIPS 206 team, pqc-forum, Sept. 28, 2026</span></li>
 <li id="ref-46">Your Call: Forecast Log <span class="pub">— the author's running log of Your Call predictions and scores</span></li>
+<li id="ref-47"><a href="https://www.bls.gov/news.release/empsit.nr0.htm" rel="noopener">The Employment Situation — November 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec 4, 2026</span></li>
+<li id="ref-48"><a href="https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring" rel="noopener">November Jobs Report Expected to Show Slower, Steady Hiring</a> <span class="pub">— Morningstar, undated (preview of the Dec. 4, 2026 release; accessed Dec 4, 2026)</span></li>
+<li id="ref-49"><a href="https://www.bls.gov/news.release/empsit.a.htm" rel="noopener">Employment Situation Summary Table A. Household data, seasonally adjusted</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec 4, 2026</span></li>
+<li id="ref-50"><a href="https://www.bls.gov/news.release/empsit.b.htm" rel="noopener">Employment Situation Summary Table B. Establishment data, seasonally adjusted</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec 4, 2026</span></li>
 </ol>
 
 ### Notes on the data
@@ -325,5 +334,10 @@ IBM's third quarter of 2026 (reported Oct. 21): revenue of $17.1 billion, up 5% 
 - **General background (not tied to a cited page):** the padlock analogy and the definition of public-key cryptography; post-quantum cryptography as encryption designed to survive a quantum computer; that multiplying primes is fast while recovering them is slow for ordinary computers; that elliptic-curve cryptography gets similar strength from shorter keys; that whoever can sign with a coin's private key can spend it; that qubits lose information easily, so error-correcting codes use extra qubits to check the others; that exact linear equations can be solved with school algebra; how clock (modular) arithmetic wraps around; that an eavesdropper sees the public numbers but not the secret, and why the small errors protect the secret while still letting the owner decode; that an initial public draft of a federal standard opens public comment before a final version; that the Australia-New Guinea landmass is where wallabies are native and Tanimbar is in Indonesia; that a capsid is a virus's protein shell; and that the Bureau of Labor Statistics publishes the monthly jobs report.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-20" title="Source 20">20</a>,<a href="#ref-21" title="Source 21">21</a></sup>.
 - **Connectors used:** FMP (indexes, bitcoin, Brent check, Treasury rates), Alpha Vantage (stock prices, bitcoin cross-check), PubMed (quick-hit papers<sup class="cite"><a href="#ref-17" title="Source 17">17</a>,<a href="#ref-18" title="Source 18">18</a></sup>); Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- November jobs figures, the September and October revisions and the 12-month average are from the BLS release text; the October unemployment rate and October average hourly earnings are from BLS Summary Tables A and B. All are seasonally adjusted; November and October payroll and earnings figures are preliminary.
+- The expected payroll gain of 90,000 is the FactSet forecast as reported by Morningstar before the release; it was set against October's original estimate of +165,000, since revised to +144,000.
+<!-- /econ-notes -->
 
 </section>
