@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<rect width="720" height="560" fill="#f7f4ed"/>
+<rect x="40" y="30" width="300" height="240" rx="12" fill="none" stroke="#d9d3c4" stroke-width="1.5"/>
+<text x="54" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#16202b">1. Normal eye</text>
+<text x="54" y="78" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#16202b">focus lands on the retina</text>
+<rect x="380" y="30" width="300" height="240" rx="12" fill="none" stroke="#d9d3c4" stroke-width="1.5"/>
+<text x="394" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#16202b">2. Nearsighted eye (too long)</text>
+<text x="394" y="78" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#16202b">focus lands in front of the retina</text>
+<rect x="40" y="290" width="300" height="240" rx="12" fill="none" stroke="#d9d3c4" stroke-width="1.5"/>
+<text x="54" y="316" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#16202b">3. Ordinary glasses</text>
+<text x="54" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#16202b">center sharp; edges focus behind the retina</text>
+<rect x="380" y="290" width="300" height="240" rx="12" fill="none" stroke="#d9d3c4" stroke-width="1.5"/>
+<text x="394" y="316" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#16202b">4. Ringed lens (MiSight-style)</text>
+<text x="394" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#16202b">center sharp; part of the light focuses in front</text>
+<ellipse cx="195.0" cy="180" rx="85.0" ry="62" fill="white" stroke="#16202b" stroke-width="2.2"/>
+<path d="M 274 125 Q 286 180 274 235" fill="none" stroke="#b5462f" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="132" cy="180" rx="9" ry="30" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<line x1="40" y1="146" x2="132" y2="146" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="132" y1="146" x2="274" y2="180" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40" y1="214" x2="132" y2="214" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="132" y1="214" x2="274" y2="180" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<text x="274" y="268" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#b5462f">retina</text>
+<ellipse cx="550.0" cy="180" rx="100.0" ry="62" fill="white" stroke="#16202b" stroke-width="2.2"/>
+<path d="M 644 125 Q 656 180 644 235" fill="none" stroke="#b5462f" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="472" cy="180" rx="9" ry="30" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<line x1="380" y1="146" x2="472" y2="146" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="472" y1="146" x2="620" y2="180" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="620" y1="180" x2="644" y2="185.51351351351352" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="380" y1="214" x2="472" y2="214" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="472" y1="214" x2="620" y2="180" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="620" y1="180" x2="644" y2="174.48648648648648" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="620" cy="180" r="5" fill="#16202b"/>
+<text x="620" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#16202b">focus</text>
+<ellipse cx="210.0" cy="440" rx="100.0" ry="62" fill="white" stroke="#16202b" stroke-width="2.2"/>
+<path d="M 304 385 Q 316 440 304 495" fill="none" stroke="#b5462f" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="132" cy="440" rx="9" ry="30" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<rect x="58" y="390" width="10" height="100" rx="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<line x1="48" y1="426" x2="132" y2="426" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="132" y1="426" x2="304" y2="440" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="48" y1="454" x2="132" y2="454" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="132" y1="454" x2="304" y2="440" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="48" y1="396" x2="132" y2="396" stroke="#8fd3ea" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="132" y1="396" x2="302" y2="434" stroke="#8fd3ea" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="302" y1="434" x2="340" y2="444" stroke="#8fd3ea" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="330" y="378" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#16202b">edges: behind</text>
+<ellipse cx="550.0" cy="440" rx="100.0" ry="62" fill="white" stroke="#16202b" stroke-width="2.2"/>
+<path d="M 644 385 Q 656 440 644 495" fill="none" stroke="#b5462f" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="472" cy="440" rx="9" ry="30" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<rect x="398" y="390" width="10" height="100" rx="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<line x1="388" y1="426" x2="472" y2="426" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="472" y1="426" x2="644" y2="440" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="388" y1="454" x2="472" y2="454" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="472" y1="454" x2="644" y2="440" stroke="#0e6b8c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="388" y1="396" x2="472" y2="396" stroke="#e08a2c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="472" y1="396" x2="590" y2="440" stroke="#e08a2c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="590" y1="440" x2="644" y2="450" stroke="#e08a2c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="590" cy="440" r="5" fill="#e08a2c"/>
+<text x="590" y="520" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#16202b">rings: in front</text>
+<text x="30" y="548" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#16202b">An illustration, not to scale. Teal: light through the center; orange: light through the treatment rings.</text>
+</svg>
