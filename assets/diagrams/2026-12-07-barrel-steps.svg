@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+<rect width="720" height="430" fill="#f7f4ed"/>
+<text x="360" y="34" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#16202b">One barrel, four years (illustration)</text>
+<rect x="20" y="70" width="160" height="190" rx="12" fill="#ffffff" stroke="#16202b" stroke-width="2.2"/>
+<text x="100.0" y="104" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0e6b8c">1. Fill</text>
+<text x="100.0" y="148" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">200 L at 125 proof</text>
+<text x="100.0" y="182" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">125 L alcohol</text>
+<text x="100.0" y="216" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">75 L water</text>
+<path d="M181 165 L192 165" stroke="#16202b" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="193" y="70" width="160" height="190" rx="12" fill="#ffffff" stroke="#16202b" stroke-width="2.2"/>
+<text x="273.0" y="104" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0e6b8c">2. Four years</text>
+<text x="273.0" y="148" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">4% lost each year</text>
+<text x="273.0" y="182" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">about 170 L left</text>
+<path d="M354 165 L365 165" stroke="#16202b" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="366" y="70" width="160" height="190" rx="12" fill="#ffffff" stroke="#16202b" stroke-width="2.2"/>
+<text x="446.0" y="104" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0e6b8c">3. Proof rises</text>
+<text x="446.0" y="148" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">finishes at 130 proof</text>
+<text x="446.0" y="182" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">about 110 L alcohol</text>
+<text x="446.0" y="216" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">about 59 L water</text>
+<path d="M527 165 L538 165" stroke="#16202b" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="539" y="70" width="160" height="190" rx="12" fill="#8fd3ea" stroke="#16202b" stroke-width="2.2"/>
+<text x="619.0" y="104" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0e6b8c">4. Bottle it</text>
+<text x="619.0" y="148" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">at 80 proof: 276 L</text>
+<text x="619.0" y="182" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">about 368 bottles</text>
+<text x="619.0" y="216" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">(no losses: 417)</text>
+<rect x="120" y="292" width="480" height="70" rx="12" fill="#ffffff" stroke="#0e6b8c" stroke-width="2.5"/>
+<text x="360" y="321" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#16202b">Angel's share: about 49 bottles</text>
+<text x="360" y="347" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b">about 12% of the alcohol, gone before the first sale</text>
+<text x="360" y="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">Assumed: 200 L barrel, 4% yearly loss, 130-proof finish. 125 proof is the legal fill limit.</text>
+</svg>
