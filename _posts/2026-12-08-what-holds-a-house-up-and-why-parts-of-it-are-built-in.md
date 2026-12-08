@@ -40,9 +40,18 @@ sections:
 - **Earnings:** selected large companies that reported on Monday, before the open or after the close. Toll Brothers is today's deep dive, covered there.
 - **Ahead:** the Bureau of Labor Statistics releases the November consumer price index on Thursday, Dec. 10, at 8:30 a.m. ET<sup class="cite"><a href="#ref-9" title="Source 9">9</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Trade deficit $120.3 billion in October; third-quarter productivity revised to 4.9%
+<!-- econ-section refs=39-41 -->
 
-*Due at 8:30 a.m. ET today: U.S. international trade in goods and services for October<sup class="cite"><a href="#ref-10" title="Source 10">10</a></sup>, and revised third-quarter productivity and costs<sup class="cite"><a href="#ref-9" title="Source 9">9</a></sup>. This section fills in after the release.*
+
+- **October trade (BEA and Census Bureau):** The goods and services deficit was $120.3 billion in October, versus an expected $119.3 billion (median of 10 economists in a Wall Street Journal survey, per Dow Jones Newswires) and versus a revised $104.5 billion in September<sup class="cite"><a href="#ref-39" title="Source 39">39</a>,<a href="#ref-40" title="Source 40">40</a></sup>.
+  - **Exports and imports:** exports rose $9.1 billion to $331.4 billion and imports rose $24.8 billion to $451.6 billion, versus September<sup class="cite"><a href="#ref-39" title="Source 39">39</a></sup>.
+  - **Goods and services:** the goods deficit widened $14.6 billion to $150.3 billion and the services surplus narrowed $1.2 billion to $30.0 billion, versus September<sup class="cite"><a href="#ref-39" title="Source 39">39</a></sup>.
+  - **Goods imports:** up $23.0 billion to $369.6 billion versus September; on a Census basis, capital goods imports rose $14.5 billion, including a $6.8 billion increase in computer accessories<sup class="cite"><a href="#ref-39" title="Source 39">39</a></sup>.
+- **Third-quarter productivity, revised (BLS):** Nonfarm business labor productivity rose at a 4.9% annualized rate in the third quarter, versus an expected 4.5% (median of 6 economists in the same Wall Street Journal survey) and versus the preliminary estimate of 3.6%<sup class="cite"><a href="#ref-41" title="Source 41">41</a>,<a href="#ref-40" title="Source 40">40</a></sup>. BLS said the increase was the highest since the third quarter of 2020<sup class="cite"><a href="#ref-41" title="Source 41">41</a></sup>.
+  - **Unit labor costs:** fell at a 2.0% annualized rate, versus an expected decline of 1.5% (same survey) and versus the preliminary estimate of a 0.7% decline<sup class="cite"><a href="#ref-41" title="Source 41">41</a>,<a href="#ref-40" title="Source 40">40</a></sup>.
+  - **Output and hours:** output rose 4.9% and hours worked were unchanged; BLS said the upward revision to productivity reflected a 1.2-percentage-point upward revision to output and a 0.1-point downward revision to hours<sup class="cite"><a href="#ref-41" title="Source 41">41</a></sup>.
+  - **Year over year:** productivity rose 2.4% from the third quarter of 2025, and unit labor costs rose 1.8% over the last four quarters<sup class="cite"><a href="#ref-41" title="Source 41">41</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -303,6 +312,9 @@ In its fiscal fourth quarter (August to October 2026), home sales revenue rose t
 <li id="ref-36"><a href="https://www.international.gc.ca/controls-controles/softwood-bois_oeuvre/index.aspx" rel="noopener">Softwood lumber</a> <span class="pub">— Global Affairs Canada (modified Dec. 1, 2026)</span></li>
 <li id="ref-37"><a href="https://eyeonhousing.org/2026/10/market-share-for-modular-and-other-non-site-built-housing-in-2025/" rel="noopener">Market Share for Modular and Other Non-Site-Built Housing in 2025</a> <span class="pub">— NAHB Eye on Housing, Oct. 21, 2026</span></li>
 <li id="ref-38"><a href="https://ca.finance.yahoo.com/news/howard-lutnick-quietly-restarts-canada-130000627.html" rel="noopener">Howard Lutnick quietly restarts Canada-U.S. trade talks, but only on steel, aluminum, lumber and auto tariffs</a> <span class="pub">— money.ca (David Saric), via Yahoo Finance Canada, Nov. 4, 2026</span></li>
+<li id="ref-39"><a href="https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026" rel="noopener">U.S. International Trade in Goods and Services, October 2026</a> <span class="pub">— U.S. Bureau of Economic Analysis, Dec 8, 2026</span></li>
+<li id="ref-40"><a href="https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead" rel="noopener">Consumer Price Index Seen Down 0.1% Over Month — Data Week Ahead</a> <span class="pub">— Dow Jones Newswires via Morningstar, Dec 4, 2026</span></li>
+<li id="ref-41"><a href="https://www.bls.gov/news.release/prod2.nr0.htm" rel="noopener">Productivity and Costs, Third Quarter 2026, Revised</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec 8, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -319,6 +331,12 @@ In its fiscal fourth quarter (August to October 2026), home sales revenue rose t
 - **General background (not tied to a cited page):** the bucket-brigade, drinking-straw and snowshoe analogies; that a 160-pound person on a 4-square-foot area spreads 40 psf; that loads add up as they go down; that a triangle cannot change shape without changing a side's length, while a pinned rectangle can be pushed into a parallelogram; that a truss turns roof weight into pushes and pulls along its boards; that wind can push walls sideways and lift a roof; that soil is much weaker than wood; that OSB is oriented strand board made of pressed wood flakes; that a wall panel is framed in a factory and trucked to the site; that the Knesset has 120 seats; that D.R. Horton is a large homebuilder; that wood is strong when squeezed along its length and a slender piece tends to bow sideways before it crushes; that truss joints use toothed metal plates pressed into the wood; that a roof often spans the house with no walls underneath; that the IRC is a model building code; that Laurier-Sainte-Marie is a Montreal seat and the first names of Steven Guilbeault, Gadi Eisenkot and Zach Charbonnet; that the Seahawks-Cowboys game was Monday Night Football; the plain-words glosses of shear walls, rough-in and antidumping and countervailing duties.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-18" title="Source 18">18</a>,<a href="#ref-19" title="Source 19">19</a></sup>.
 - **Connectors used:** FMP (indexes, Brent, bitcoin, Treasury rates), Alpha Vantage (Tesla, Nvidia, bitcoin cross-check); the Toll Brothers release and annual report were read directly from www.sec.gov; Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- Trade figures are from BEA's release text; they are seasonally adjusted and on a balance-of-payments basis, except the capital goods and computer accessories changes, which BEA gives on a Census basis. September's $104.5 billion deficit is BEA's revised figure.
+- Productivity, output, hours and unit labor cost changes for the quarter are seasonally adjusted annualized rates from the BLS release; the preliminary estimates and the revision breakdown are as BLS states them in the same release.
+- Expected figures are medians from a Wall Street Journal survey of economists, as listed in Dow Jones Newswires' Data Week Ahead on Dec. 4; that list gave the prior readings as a $105.05 billion September deficit, +3.6% productivity and -0.7% unit labor costs, set before today's revisions.
+<!-- /econ-notes -->
 
 </details>
 
