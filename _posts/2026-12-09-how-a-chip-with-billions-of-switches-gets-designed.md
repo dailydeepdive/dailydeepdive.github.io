@@ -5,7 +5,7 @@ covering: "Tuesday, Dec. 8"
 summary: "The S&P 500 rose 0.5% and the Nasdaq 0.8% as technology stocks rebounded, with Microsoft up 4.0%, Brent crude settled up 1% at $90.75 after a drone strike on a Saudi gas facility, and the U.S. imposed new sanctions on dozens of Iran-linked targets. When diving deep, learn about how engineers turn a written description of a chip into a map of billions of switches, using design software of the kind Synopsys sells, and why every signal on the chip has to finish its trip before the next tick of its clock."
 description: "The S&P 500 rose 0.5% and the Nasdaq 0.8% as technology stocks rebounded, with Microsoft up 4.0%, Brent crude settled up 1% at $90.75 after a drone strike on a Saudi gas facility, and the U.S. imposed new sanctions on dozens of Iran-linked targets. When diving deep, learn about how engineers turn a written description of a chip into a map of billions of switches, using design software of the kind Synopsys sells, and why every signal on the chip has to finish its trip before the next tick of its clock."
 field: "electrical and computer engineering / chip design (electronic design automation)"
-deep_minutes: 11
+deep_minutes: 12
 snorkel_minutes: 3
 sections:
   - { label: "Markets", id: markets }
@@ -230,8 +230,9 @@ In its fiscal fourth quarter (August to October 2026), revenue rose to $2.612 bi
 
 ### Why it matters
 
-- **A modern digital chip passes through this pipeline.** A design must be described, turned into gates, laid out, timed and tested before it is handed off for manufacturing<sup class="cite"><a href="#ref-25" title="Source 25">25</a>,<a href="#ref-26" title="Source 26">26</a>,<a href="#ref-28" title="Source 28">28</a>,<a href="#ref-30" title="Source 30">30</a>,<a href="#ref-31" title="Source 31">31</a></sup>.
-- **Mistakes are costly.** With first-try success at 14% in the 2024 study, catching bugs before tape-out takes much of the work<sup class="cite"><a href="#ref-34" title="Source 34">34</a></sup>.
+- **U.S. export rules reach chip-design software.** U.S. export rules restrict exports of design software made for developing certain chips and for advanced multi-chip packaging, and China export restrictions, including some imposed in mid-2025 and later rescinded, hurt its business in China, the company says<sup class="cite"><a href="#ref-23" title="Source 23">23</a></sup>. Our read: without these tools, designing leading-edge chips could be much harder, which may be why they are treated as strategic.
+- **Designing the newest chips is costly and risky.** In 2023, International Business Strategies estimated that designing a fairly large 2-nanometer chip from scratch would cost $725 million for a company with no ready-made blocks of its own<sup class="cite"><a href="#ref-38" title="Source 38">38</a></sup>, and only 14% of custom chip projects worked on the first try in the 2024 study<sup class="cite"><a href="#ref-34" title="Source 34">34</a></sup>. Our read: leading-edge design may stay limited to companies with very large budgets, and tools that cut design time or respins could widen that group.
+- **AI hardware runs through this pipeline.** Each Blackwell GPU packs 208 billion transistors across two dies<sup class="cite"><a href="#ref-24" title="Source 24">24</a></sup>, and in July 2026 Synopsys said AMD used its multi-die tools, with emulation models of up to 20 billion gates, to design the MI455X<sup class="cite"><a href="#ref-33" title="Source 33">33</a></sup>. Our read: as AI chips grow larger and split into several dies, how fast they can be designed and checked could become one of the limits on how quickly new AI hardware arrives.
 
 ### Talking points
 
