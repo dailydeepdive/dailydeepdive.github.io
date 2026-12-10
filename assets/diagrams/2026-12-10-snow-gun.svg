@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 395" width="720" height="395">
+<rect width="720" height="395" fill="#f7f4ed"/>
+<text x="360" y="32" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#16202b" text-anchor="middle">How a snow gun makes snow (simplified illustration)</text>
+<rect x="20" y="80" width="150" height="54" rx="10" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/><text x="95" y="104" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#16202b" text-anchor="middle">Water</text><text x="95" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#16202b" text-anchor="middle">pumped in</text>
+<rect x="20" y="150" width="150" height="54" rx="10" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/><text x="95" y="174" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#16202b" text-anchor="middle">Compressed air</text><text x="95" y="194" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#16202b" text-anchor="middle">or a big fan</text>
+<rect x="20" y="220" width="150" height="54" rx="10" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/><text x="95" y="244" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#16202b" text-anchor="middle">Seeds</text><text x="95" y="264" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#16202b" text-anchor="middle">ice or bacterial protein</text>
+<rect x="210" y="140" width="110" height="74" rx="12" fill="#0e6b8c" stroke="#16202b" stroke-width="2"/><text x="265" y="172" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Nozzles</text><text x="265" y="194" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">shatter + seed</text>
+<line x1="170" y1="107" x2="210" y2="177" stroke="#16202b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="170" y1="177" x2="210" y2="177" stroke="#16202b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="170" y1="247" x2="210" y2="177" stroke="#16202b" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="340" cy="202" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="358" cy="194" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="376" cy="181" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="394" cy="174" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="412" cy="165" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="430" cy="153" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="448" cy="148" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="466" cy="154" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="484" cy="148" r="4" fill="#8fd3ea" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="502" cy="150" r="5" fill="#ffffff" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="520" cy="162" r="5" fill="#ffffff" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="538" cy="164" r="5" fill="#ffffff" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="556" cy="176" r="5" fill="#ffffff" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="574" cy="182" r="5" fill="#ffffff" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="592" cy="195" r="5" fill="#ffffff" stroke="#16202b" stroke-width="1.5"/>
+<circle cx="610" cy="202" r="5" fill="#ffffff" stroke="#16202b" stroke-width="1.5"/>
+<text x="460" y="78" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#16202b" text-anchor="middle">Droplets fly through cold, dry air</text>
+<text x="460" y="98" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#16202b" text-anchor="middle">a little water evaporates and carries heat away</text>
+<path d="M390 142 q6 -8 0 -14 q-6 -8 0 -14" fill="none" stroke="#0e6b8c" stroke-width="2" stroke-linecap="round"/>
+<path d="M430 142 q6 -8 0 -14 q-6 -8 0 -14" fill="none" stroke="#0e6b8c" stroke-width="2" stroke-linecap="round"/>
+<path d="M470 142 q6 -8 0 -14 q-6 -8 0 -14" fill="none" stroke="#0e6b8c" stroke-width="2" stroke-linecap="round"/>
+<path d="M300 345 L700 300 L700 350 L300 350 Z" fill="#ffffff" stroke="#16202b" stroke-width="2"/>
+<text x="500" y="268" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#16202b" text-anchor="middle">Dense ice pellets on the slope</text>
+<text x="500" y="288" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#16202b" text-anchor="middle">about 400-500 kg per cubic meter</text>
+<text x="360" y="380" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0e6b8c" text-anchor="middle">Needs a wet-bulb temperature at or below about 27.5-28°F (-2°C) to start</text>
+</svg>
