@@ -46,9 +46,18 @@ sections:
         - **Quality and guidance:** the adjusted gross margin fell 3.7 percentage points to 26.2%, mainly on cost inflation and other supply chain costs; organic sales rose 2.4% in Meals & Beverages (U.S. soup up 2.7%) but fell 8.3% in Snacks<sup class="cite"><a href="#ref-11" title="Source 11">11</a></sup>. It reaffirmed fiscal 2027 guidance for net sales down 2% to 4% and adjusted EPS down 17% to 24% from fiscal 2026's $9.744 billion and $2.17<sup class="cite"><a href="#ref-11" title="Source 11">11</a></sup>.
 - **Ahead:** the Bureau of Labor Statistics releases the November producer price index on Tuesday, Dec. 15, at 8:30 a.m. ET<sup class="cite"><a href="#ref-12" title="Source 12">12</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Consumer prices fell 0.1% in November; jobless claims rose to 193,000
+<!-- econ-section refs=36-40 -->
 
-*Due at 8:30 a.m. ET today: the November consumer price index (Bureau of Labor Statistics) and weekly initial jobless claims (Labor Department). This section fills in after the release.*
+
+- **November consumer prices (BLS):** The Consumer Price Index fell 0.1% in November, seasonally adjusted, versus an expected 0.1% decline (median of 11 economists in a Wall Street Journal survey, per Dow Jones Newswires) and versus a 0.4% rise in October<sup class="cite"><a href="#ref-36" title="Source 36">36</a>,<a href="#ref-38" title="Source 38">38</a></sup>. Over the 12 months ending in November, the index rose 3.7% before seasonal adjustment, versus an expected 3.7% (median of 5 economists in the same survey)<sup class="cite"><a href="#ref-36" title="Source 36">36</a>,<a href="#ref-38" title="Source 38">38</a></sup>.
+  - **Core (all items less food and energy):** up 0.2% in November, versus an expected 0.3% (median of 10 economists in the same survey) and versus 0.3% in October; up 2.9% over the 12 months ending in November, versus an expected 2.9% (median of 4 economists)<sup class="cite"><a href="#ref-36" title="Source 36">36</a>,<a href="#ref-38" title="Source 38">38</a></sup>.
+  - **Energy:** down 4.6% in November versus a 0.7% rise in October; BLS said gasoline, down 8.6%, was the largest contributor to the monthly decrease in the all items index<sup class="cite"><a href="#ref-36" title="Source 36">36</a></sup>.
+  - **Food and shelter:** food rose 0.5% in November, the same as in October, and shelter rose 0.4% in November versus 0.3% in October<sup class="cite"><a href="#ref-36" title="Source 36">36</a></sup>.
+- **November real earnings (BLS):** Real average hourly earnings for all employees rose 0.3% from October to November, seasonally adjusted, which BLS said reflected a 0.2% increase in average hourly earnings and the 0.1% CPI decline; from November 2025 to November 2026 they fell 0.7%<sup class="cite"><a href="#ref-37" title="Source 37">37</a></sup>.
+- **Weekly jobless claims (Labor Department):** Initial claims were 193,000 in the week ending Dec. 5, versus an expected 190,000 (median of 6 economists in the same Wall Street Journal survey) and versus an unrevised 181,000 the week before, per investingLive and FXStreet, which cite the Labor Department's report<sup class="cite"><a href="#ref-39" title="Source 39">39</a>,<a href="#ref-40" title="Source 40">40</a>,<a href="#ref-38" title="Source 38">38</a></sup>.
+  - **Four-week average:** 191,750, down 2,250 from the week before<sup class="cite"><a href="#ref-39" title="Source 39">39</a>,<a href="#ref-40" title="Source 40">40</a></sup>.
+  - **Continuing claims:** 1.661 million in the week ending Nov. 28, down 51,000<sup class="cite"><a href="#ref-39" title="Source 39">39</a>,<a href="#ref-40" title="Source 40">40</a></sup>, from a revised 1.712 million the week before<sup class="cite"><a href="#ref-39" title="Source 39">39</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -304,6 +313,11 @@ Its fiscal first quarter (August to October 2026) comes before ski season. Total
 <li id="ref-33"><a href="https://www.vermontpublic.org/local-news/2024-02-27/greener-snowmaking-is-helping-ski-resorts-weather-climate-change" rel="noopener">Greener snowmaking is helping ski resorts weather climate change</a> <span class="pub">— Grist (Tik Root), via Vermont Public, Feb. 27, 2024</span></li>
 <li id="ref-34"><a href="https://www.thredbo.com.au/blog/2026/our-all-weather-snowmaking-unit-is-firing-with-less-than-a-month-to-go/" rel="noopener">Our All-Weather Snowmaking Unit Is Firing With Less Than A Month To Go</a> <span class="pub">— Thredbo, May 13, 2026</span></li>
 <li id="ref-35"><a href="https://kiowacountypress.net/content/northern-colorado-snowpack-well-below-normal-arkansas-basin-holds-near-median" rel="noopener">Northern Colorado snowpack well below normal as Arkansas basin holds near median</a> <span class="pub">— Kiowa County Press, Dec. 5, 2026</span></li>
+<li id="ref-36"><a href="https://www.bls.gov/news.release/cpi.nr0.htm" rel="noopener">Consumer Price Index – November 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec 10, 2026</span></li>
+<li id="ref-37"><a href="https://www.bls.gov/news.release/realer.nr0.htm" rel="noopener">Real Earnings – November 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec 10, 2026</span></li>
+<li id="ref-38"><a href="https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead" rel="noopener">Consumer Price Index Seen Down 0.1% Over Month — Data Week Ahead</a> <span class="pub">— Dow Jones Newswires via Morningstar, Dec 4, 2026</span></li>
+<li id="ref-39"><a href="https://investinglive.com/news/us-initial-jobless-claims-shows-193k-vs-191k-expected/" rel="noopener">US initial jobless claims shows 193K vs 191K expected</a> <span class="pub">— investingLive (Greg Michalowski), Dec 10, 2026</span></li>
+<li id="ref-40"><a href="https://www.fxstreet.com/news/us-initial-jobless-claims-rose-to-193k-last-week-202612101336" rel="noopener">US Initial Jobless Claims rose to 193K last week</a> <span class="pub">— FXStreet, Dec 10, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -319,6 +333,13 @@ Its fiscal first quarter (August to October 2026) comes before ski season. Total
 - **General background (not tied to a cited page):** the swimming-pool analogy and that evaporation from wet skin cools it, more so in dry, windy air; that a droplet must lose heat to freeze; that NRCS snow-monitoring (SNOTEL) sites are automated; that natural snowflakes grow in clouds as six-sided crystals; that a snowpack is the snow piled up on mountains and that a median is the middle value of past years; that a kilowatt-hour is the energy a 1,000-watt appliance uses in an hour; Fahrenheit-Celsius conversions; that an Olympic pool holds at least 2,500 cubic meters (2.5 million liters); that fullerenes are ball-shaped carbon molecules and that fission xenon comes from atoms splitting; that frequency passes are good for a limited number of days.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-18" title="Source 18">18</a>,<a href="#ref-19" title="Source 19">19</a></sup>.
 - **Connectors used:** FMP (indexes, bitcoin, Treasury rates), Alpha Vantage (bitcoin cross-check), PubMed (quick-hit papers); company releases were read directly from www.sec.gov and Fed and Treasury data from their own sites; Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- CPI figures are from the BLS release text and its Table A: monthly changes are seasonally adjusted, and 12-month changes are not seasonally adjusted. Core means all items less food and energy.
+- Real earnings figures are from the BLS Real Earnings release for all employees on private nonfarm payrolls, seasonally adjusted.
+- Jobless claims figures are the Labor Department's numbers as reported by investingLive and FXStreet; the two articles give the same initial claims, four-week average and continuing claims figures, and investingLive gives the revised prior week for continuing claims.
+- Expected figures are medians from a Wall Street Journal survey of economists, as listed in Dow Jones Newswires' Data Week Ahead on Dec. 4, with the number of economists surveyed for each figure.
+<!-- /econ-notes -->
 
 </details>
 
