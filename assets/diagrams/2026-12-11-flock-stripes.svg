@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+<rect width="720" height="430" fill="#f7f4ed"/>
+<text x="360" y="32" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#16202b" text-anchor="middle" font-weight="bold">How a flock covers the planet (illustration, not to scale)</text>
+<rect x="40" y="90" width="640" height="210" rx="10" fill="#e9e3d6" stroke="#16202b" stroke-width="2"/>
+<text x="48" y="82" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="start" font-weight="normal">Ground seen from above (west on the left, east on the right)</text>
+<line x1="40" y1="195" x2="680" y2="195" stroke="#16202b" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="674" y="190" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#16202b" text-anchor="end" font-weight="normal">equator</text>
+<rect x="551" y="90" width="18" height="210" fill="#0e6b8c"/>
+<text x="560" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0e6b8c" text-anchor="middle" font-weight="bold">lap 1</text>
+<rect x="191" y="90" width="18" height="210" fill="#0e6b8c"/>
+<text x="200" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0e6b8c" text-anchor="middle" font-weight="bold">lap 2 (95 min later)</text>
+<rect x="236" y="90" width="18" height="210" fill="#8fd3ea"/>
+<rect x="281" y="90" width="18" height="210" fill="#8fd3ea"/>
+<rect x="326" y="90" width="18" height="210" fill="#8fd3ea"/>
+<rect x="371" y="90" width="18" height="210" fill="#8fd3ea"/>
+<rect x="416" y="90" width="18" height="210" fill="#8fd3ea"/>
+<rect x="461" y="90" width="18" height="210" fill="#8fd3ea"/>
+<rect x="506" y="90" width="18" height="210" fill="#8fd3ea"/>
+<text x="380" y="120" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle" font-weight="normal">other satellites in the flock</text>
+<text x="380" y="138" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle" font-weight="normal">fill the gap with their own stripes</text>
+<line x1="212" y1="250" x2="548" y2="250" stroke="#16202b" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="212,250 224,244 224,256" fill="#16202b"/><polygon points="548,250 536,244 536,256" fill="#16202b"/>
+<rect x="300" y="256" width="160" height="24" fill="#e9e3d6"/>
+<text x="380" y="274" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle" font-weight="bold">about 2,640 km at the equator</text>
+<text x="40" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b" text-anchor="start" font-weight="normal">Each stripe is about 32.5 km wide (one SuperDove scene).</text>
+<text x="40" y="376" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b" text-anchor="start" font-weight="normal">While a satellite makes one 95-minute lap, Earth turns about 24 degrees,</text>
+<text x="40" y="400" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#16202b" text-anchor="start" font-weight="normal">so its next stripe lands far to the west. A spread-out flock fills the gaps.</text>
+</svg>
