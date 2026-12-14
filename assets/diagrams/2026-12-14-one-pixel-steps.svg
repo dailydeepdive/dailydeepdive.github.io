@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="720" height="430" fill="#f7f4ed"/>
+<text x="24" y="34" font-size="18" font-weight="700" fill="#16202b">One pixel, one noise level (illustration; brightness -1 black to +1 white)</text>
+<rect x="24" y="54" width="672" height="62" rx="10" fill="#ffffff" fill-opacity="1" stroke="#16202b" stroke-width="2"/>
+<circle cx="56" cy="85" r="17" fill="#0e6b8c"/><text x="56" y="91" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="88" y="81" font-size="16" font-weight="700" fill="#16202b">Clean pixel</text>
+<text x="88" y="104" font-size="15" fill="#16202b">brightness 0.80</text>
+<path d="M56 116 L56 128" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="128" width="672" height="62" rx="10" fill="#ffffff" fill-opacity="1" stroke="#16202b" stroke-width="2"/>
+<circle cx="56" cy="159" r="17" fill="#0e6b8c"/><text x="56" y="165" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="88" y="155" font-size="16" font-weight="700" fill="#16202b">Add noise (halfway)</text>
+<text x="88" y="178" font-size="15" fill="#16202b">0.707 x 0.80 + 0.707 x (-1.20)</text>
+<text x="676" y="168" font-size="17" font-weight="700" text-anchor="end" fill="#0e6b8c">= -0.283</text>
+<path d="M56 190 L56 202" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="202" width="672" height="62" rx="10" fill="#ffffff" fill-opacity="1" stroke="#16202b" stroke-width="2"/>
+<circle cx="56" cy="233" r="17" fill="#0e6b8c"/><text x="56" y="239" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="88" y="229" font-size="16" font-weight="700" fill="#16202b">Network guesses noise</text>
+<text x="88" y="252" font-size="15" fill="#16202b">guess -1.10 (true -1.20)</text>
+<path d="M56 264 L56 276" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="276" width="672" height="62" rx="10" fill="#8fd3ea" fill-opacity="0.55" stroke="#0e6b8c" stroke-width="2.6"/>
+<circle cx="56" cy="307" r="17" fill="#0e6b8c"/><text x="56" y="313" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="88" y="303" font-size="16" font-weight="700" fill="#16202b">Work back to clean</text>
+<text x="88" y="326" font-size="15" fill="#16202b">(-0.283 + 0.707 x 1.10) / 0.707</text>
+<text x="676" y="316" font-size="17" font-weight="700" text-anchor="end" fill="#0e6b8c">= 0.700</text>
+<path d="M56 338 L56 350" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="350" width="672" height="62" rx="10" fill="#ffffff" fill-opacity="1" stroke="#16202b" stroke-width="2"/>
+<circle cx="56" cy="381" r="17" fill="#0e6b8c"/><text x="56" y="387" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="88" y="377" font-size="16" font-weight="700" fill="#16202b">Grade the guess</text>
+<text x="88" y="400" font-size="15" fill="#16202b">0.80 - 0.700 = 0.10 too dark</text>
+<text x="676" y="390" font-size="17" font-weight="700" text-anchor="end" fill="#0e6b8c">squared error 0.01</text>
+</svg>
