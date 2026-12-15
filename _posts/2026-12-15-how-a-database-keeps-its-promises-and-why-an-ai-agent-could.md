@@ -42,9 +42,15 @@ sections:
         - **Quality and guidance:** sales at stores outside the comparison group, such as newer ones, rose $11.5 million, while comparable store sales fell $11.8 million, mainly because of less walk-in business<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>. Management estimated comparable sales would have been down about 2.0% without Halloween falling on a Saturday, and the CEO cited about $45 million in cost savings identified and under way<sup class="cite"><a href="#ref-5" title="Source 5">5</a></sup>. Year-earlier figures were revised to correct an error in deferred entertainment revenue<sup class="cite"><a href="#ref-5" title="Source 5">5</a></sup>.
 - **Ahead:** a report on November retail sales is due Wednesday and Micron reports results on Thursday, per AP<sup class="cite"><a href="#ref-2" title="Source 2">2</a></sup>; the Bureau of Labor Statistics releases November import and export prices on Thursday, Dec. 17, at 8:30 a.m. ET<sup class="cite"><a href="#ref-7" title="Source 7">7</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): producer prices fell 0.1% in November and rose 5.7% from a year earlier
+<!-- econ-section refs=40-42 -->
 
-*Due at 8:30 a.m. ET today: Producer Price Index for November 2026 (Bureau of Labor Statistics). This section fills in after the release.*
+
+- **Producer Price Index, November 2026:** the index for final demand fell 0.1% from October, seasonally adjusted, versus a 0.1% increase in October<sup class="cite"><a href="#ref-40" title="Source 40">40</a></sup>. Over the 12 months ended in November it rose 5.7%, not seasonally adjusted, versus 6.3% for the 12 months ended in October<sup class="cite"><a href="#ref-40" title="Source 40">40</a></sup>.
+    - **Less foods, energy and trade services:** up 0.4% in November, the same as in October, and up 4.9% over the 12 months ended in November, versus 4.8% for the 12 months ended in October<sup class="cite"><a href="#ref-40" title="Source 40">40</a></sup>.
+    - **Less foods and energy:** up 0.4% in November, versus no change in October, and up 4.9% over the 12 months ended in November<sup class="cite"><a href="#ref-41" title="Source 41">41</a></sup>.
+    - **Goods and services:** final demand goods prices fell 1.4% in November, with energy down 6.8% and foods down 0.8%; final demand services prices rose 0.5% after a 0.2% decline in October<sup class="cite"><a href="#ref-40" title="Source 40">40</a></sup>. BLS says gasoline, down 15.6%, accounted for over 80% of the decrease in the goods index<sup class="cite"><a href="#ref-40" title="Source 40">40</a></sup>.
+    - **Revisions:** October's monthly change in the final demand index is now 0.1%, first reported as 0.3%, and its 12-month change is now 6.3%, first reported as 6.5%<sup class="cite"><a href="#ref-40" title="Source 40">40</a>,<a href="#ref-42" title="Source 42">42</a></sup>. October's change in final demand services prices is now a 0.2% decline, first reported as a 0.2% increase<sup class="cite"><a href="#ref-40" title="Source 40">40</a>,<a href="#ref-42" title="Source 42">42</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -315,6 +321,9 @@ In its fiscal second quarter (ended Nov. 30, 2026), Oracle's revenue rose 38% fr
 <li id="ref-37"><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm" rel="noopener">Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion (Form 8-K, Exhibit 99.1)</a> <span class="pub">— Oracle via SEC, Dec. 14, 2026</span></li>
 <li id="ref-38"><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm" rel="noopener">Oracle first-quarter fiscal 2027 results (Form 8-K, Exhibit 99.1)</a> <span class="pub">— Oracle via SEC, Sept. 10, 2026</span></li>
 <li id="ref-39"><a href="https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/" rel="noopener">AI Incident Roundup – August, September, and October 2026</a> <span class="pub">— AI Incident Database (Daniel Atherton), Nov. 6, 2026</span></li>
+<li id="ref-40"><a href="https://www.bls.gov/news.release/ppi.nr0.htm" rel="noopener">Producer Price Indexes, November 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec. 15, 2026</span></li>
+<li id="ref-41"><a href="https://www.bls.gov/news.release/ppi.t01.htm" rel="noopener">Producer Price Index, Table 1: Final demand, November 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec. 15, 2026</span></li>
+<li id="ref-42"><a href="https://www.bls.gov/news.release/archives/ppi_11132026.htm" rel="noopener">Producer Price Indexes, October 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Nov. 13, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -333,6 +342,11 @@ In its fiscal second quarter (ended Nov. 30, 2026), Oracle's revenue rose 38% fr
 - **General background (not tied to a cited page):** what a database, a replica and a spreadsheet are, and why many simultaneous users or a power failure cause trouble for a plain file; that index pages can hold hundreds of entries and that reach multiplies at each level; that two withdrawals starting from the same balance could overwrite each other; that a replica repeats whatever change it is sent, including a deletion, so undoing a wrong instruction takes something older to go back to, such as a separate backup; that a database carries out any command from a user with permission; that Amazon's Availability Zones are separate groups of data centers; that UPI moves money directly between bank accounts; that TPC-C scores count new orders processed per minute (tpmC) and the test checks that records stay correct; that companies want databases close to their other software; that waiting for a disk or a distant copy adds delay; that a copy can lag behind the original; that Oracle sells database software; that troodontids were small-to-large feathered relatives of birds and that postcranial means the skeleton below the head; the village-bank analogy.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-16" title="Source 16">16</a>,<a href="#ref-17" title="Source 17">17</a></sup>.
 - **Connectors used:** FMP (indexes, Brent, bitcoin, Treasury rates), Alpha Vantage (JPMorgan Chase, Bristol Myers Squibb, bitcoin cross-check), PubMed (quick-hit papers); company filings were read directly from www.sec.gov and Treasury and BLS data from their own sites; Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- **Producer prices:** all figures are as published by the Bureau of Labor Statistics. One-month changes are seasonally adjusted and 12-month changes are not. October comparisons use the revised figures in the November release unless the text says first reported; BLS revised July through October to reflect late reports and corrections by respondents.
+- **Two narrower producer price measures:** one excludes foods, energy and trade services, and the other excludes only foods and energy. Both rose 0.4% in November and 4.9% over 12 months.
+<!-- /econ-notes -->
 
 </details>
 
