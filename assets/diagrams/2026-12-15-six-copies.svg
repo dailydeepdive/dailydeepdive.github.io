@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400">
+<rect width="720" height="400" fill="#f7f4ed"/>
+<text x="360" y="32" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#16202b" text-anchor="middle">Six copies, three groups of data centers</text>
+<rect x="20" y="60" width="210" height="170" rx="8" fill="white" stroke="#16202b" stroke-width="2"/>
+<text x="125" y="84" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Group 1</text>
+<rect x="40" y="100" width="80" height="84" rx="8" fill="#8fd3ea" stroke="#0e6b8c" stroke-width="2.5"/>
+<text x="80" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Copy 1</text>
+<text x="80" y="164" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c" text-anchor="middle">has it</text>
+<rect x="130" y="100" width="80" height="84" rx="8" fill="#8fd3ea" stroke="#0e6b8c" stroke-width="2.5"/>
+<text x="170" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Copy 2</text>
+<text x="170" y="164" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c" text-anchor="middle">has it</text>
+<rect x="255" y="60" width="210" height="170" rx="8" fill="white" stroke="#16202b" stroke-width="2"/>
+<text x="360" y="84" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Group 2</text>
+<rect x="275" y="100" width="80" height="84" rx="8" fill="#8fd3ea" stroke="#0e6b8c" stroke-width="2.5"/>
+<text x="315" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Copy 3</text>
+<text x="315" y="164" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c" text-anchor="middle">has it</text>
+<rect x="365" y="100" width="80" height="84" rx="8" fill="#8fd3ea" stroke="#0e6b8c" stroke-width="2.5"/>
+<text x="405" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Copy 4</text>
+<text x="405" y="164" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c" text-anchor="middle">has it</text>
+<rect x="360" y="95" width="90" height="94" rx="10" fill="none" stroke="#b4472e" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="405" y="214" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b4472e" text-anchor="middle">asked</text>
+<rect x="490" y="60" width="210" height="170" rx="8" fill="white" stroke="#16202b" stroke-width="2"/>
+<text x="595" y="84" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Group 3</text>
+<rect x="510" y="100" width="80" height="84" rx="8" fill="white" stroke="#16202b" stroke-width="2.5"/>
+<text x="550" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Copy 5</text>
+<text x="550" y="164" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#16202b" text-anchor="middle">not yet</text>
+<rect x="505" y="95" width="90" height="94" rx="10" fill="none" stroke="#b4472e" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="550" y="214" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b4472e" text-anchor="middle">asked</text>
+<rect x="600" y="100" width="80" height="84" rx="8" fill="white" stroke="#16202b" stroke-width="2.5"/>
+<text x="640" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b" text-anchor="middle">Copy 6</text>
+<text x="640" y="164" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#16202b" text-anchor="middle">not yet</text>
+<rect x="595" y="95" width="90" height="94" rx="10" fill="none" stroke="#b4472e" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="640" y="214" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b4472e" text-anchor="middle">asked</text>
+<text x="360" y="268" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0e6b8c" text-anchor="middle">Saved: 4 of 6 copies confirm the change (blue)</text>
+<text x="360" y="298" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#b4472e" text-anchor="middle">Checked: any 3 of 6 copies are asked (dashed)</text>
+<text x="360" y="340" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#16202b" text-anchor="middle">4 + 3 = 7, one more than 6</text>
+<text x="360" y="372" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#16202b" text-anchor="middle">So at least one copy asked always has the newest change (here, copy 4)</text>
+</svg>
