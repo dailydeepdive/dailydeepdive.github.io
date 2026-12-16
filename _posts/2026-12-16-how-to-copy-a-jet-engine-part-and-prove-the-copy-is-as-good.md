@@ -44,9 +44,14 @@ sections:
         - **Quality and guidance:** without acquisitions, sales grew 10%<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>. Much of the profit comes from partly owned companies: its share of their income was $38.8 million, up $9.7 million, compared with operating income of $20.4 million<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>. The release gave no numerical outlook<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>.
 - **Ahead:** the Bureau of Labor Statistics releases November import and export prices on Thursday, Dec. 17, at 8:30 a.m. ET<sup class="cite"><a href="#ref-7" title="Source 7">7</a></sup>; the third estimate of third-quarter GDP and November personal income and spending are due Wednesday, Dec. 23, at 8:30 a.m. ET<sup class="cite"><a href="#ref-8" title="Source 8">8</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Retail sales were unchanged in November, after a 0.3% rise in October
+<!-- econ-section refs=38-39 -->
 
-*Due at 8:30 a.m. ET today: Retail sales for November 2026 (Census Bureau). This section fills in after the release.*
+
+- **Retail sales (November 2026):** retail sales were $748.7 billion, virtually unchanged from October, versus a 0.3% rise in October (revised from 0.2%), per the Census Bureau<sup class="cite"><a href="#ref-38" title="Source 38">38</a></sup>.
+    - **Year over year:** up 6.2% in November, versus 6.9% in October (revised from 6.8%)<sup class="cite"><a href="#ref-38" title="Source 38">38</a></sup>.
+    - **Core (excluding automobiles, gasoline, building materials and food services):** up 0.7% in November from October, versus a 0.4% rise in October (revised from 0.6%), per Reuters<sup class="cite"><a href="#ref-39" title="Source 39">39</a></sup>.
+    - **Three months:** total sales for September through November 2026 were up 6.6% from the same period a year earlier<sup class="cite"><a href="#ref-38" title="Source 38">38</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -323,6 +328,8 @@ In its fiscal fourth quarter (August to October 2026), HEICO's net sales rose 21
 <li id="ref-35"><a href="https://aviationweek.com/mro/supply-chain/supply-chain-pressures-strengthen-pma-adoption-across-global-markets" rel="noopener">Supply Chain Pressures Strengthen PMA Adoption Across Global Markets</a> <span class="pub">— Aviation Week (Paul Seidenman and David Spanovich), Oct. 8, 2026</span></li>
 <li id="ref-36"><a href="https://www.iata.org/contentassets/85b59d951fc04c1c83fa2aab47824300/single-aisle-aircraft-engines-mro.pdf" rel="noopener">Single aisle engine MRO: strategic levers to address supply chain challenges</a> <span class="pub">— Emerton, with IATA, June 2026</span></li>
 <li id="ref-37"><a href="https://chromalloy.suite.accessnewswire.com/browse/pr" rel="noopener">Chromalloy press releases, November 2024 to October 2026</a> <span class="pub">— Chromalloy, via ACCESS Newswire</span></li>
+<li id="ref-38"><a href="https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336" rel="noopener">United States Retail Sales virtually unchanged at $748.7 billion in November</a> <span class="pub">— FXStreet, Dec. 16, 2026</span></li>
+<li id="ref-39"><a href="https://www.devdiscourse.com/article/international/4022151-us-retail-sales-unchanged-in-november-as-expected" rel="noopener">US retail sales unchanged in November as expected</a> <span class="pub">— Reuters, via Devdiscourse, Dec. 16, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -341,6 +348,10 @@ In its fiscal fourth quarter (August to October 2026), HEICO's net sales rose 21
 - **General background (not tied to a cited page):** what a turbine blade does and where it sits; that hot gas attacks metal surfaces; that blades are replaced repeatedly over an engine's life; that laboratories can identify the metals in an alloy; that metals are made of grains whose size and direction depend on casting and cooling; that cooling metal too quickly can leave it brittle; that machines vary slightly from piece to piece; that vanes are fixed and blades spin; that League One is two divisions below the Premier League, where Manchester City play; the bakery analogy.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-16" title="Source 16">16</a>,<a href="#ref-17" title="Source 17">17</a></sup>.
 - **Connectors used:** FMP (indexes, Brent, bitcoin, Nvidia, Treasury rates), Alpha Vantage (Oracle, Cloudflare, bitcoin cross-check), PubMed (the New England Journal of Medicine paper); company filings were read directly from www.sec.gov, and Treasury, BLS and BEA data from their own sites; Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- 8:30 a.m. retail sales: the November 2026 figures are from the Census Bureau's retail sales report, as reported by FXStreet (total, year over year, three-month) and Reuters (core); the October comparisons are the revised figures those articles give, with the first-reported figures in parentheses.
+<!-- /econ-notes -->
 
 </details>
 
