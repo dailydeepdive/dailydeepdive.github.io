@@ -49,9 +49,21 @@ sections:
         - **Quality and guidance:** lower operating expenses, including lower incentive pay, helped keep adjusted EPS flat even as gross margin slipped to 38.1% from 39.0% a year earlier<sup class="cite"><a href="#ref-12" title="Source 12">12</a></sup>. It cut its fiscal 2027 outlook to sales of $3.76 billion to $3.86 billion, from $3.88 billion to $4.03 billion, and adjusted EPS of $1.65 to $1.85, from $1.85 to $2.15<sup class="cite"><a href="#ref-12" title="Source 12">12</a></sup>.
 - **Ahead:** the third estimate of third-quarter GDP and November personal income and spending are due Wednesday, Dec. 23, at 8:30 a.m. ET<sup class="cite"><a href="#ref-13" title="Source 13">13</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Jobless claims fell to 181,000; November housing starts fell 7.1%; import prices rose 0.8%
+<!-- econ-section refs=54-61 -->
 
-*Due at 8:30 a.m. ET today: weekly jobless claims (Labor Department), housing starts and building permits for November 2026 (Census Bureau), and import and export prices for November 2026 (Bureau of Labor Statistics). This section fills in after the release.*
+
+- **Jobless claims (week ended Dec. 12):** initial claims were 181,000, versus 195,000 the week before (revised from 193,000<sup class="cite"><a href="#ref-55" title="Source 55">55</a></sup>), per the Labor Department<sup class="cite"><a href="#ref-54" title="Source 54">54</a></sup>.
+    - **Four-week average:** 187,000, down 5,250 from the prior week's revised average<sup class="cite"><a href="#ref-54" title="Source 54">54</a></sup>.
+    - **Continuing claims:** 1,683,000 in the week ended Dec. 5, up 30,000 from the prior week's revised level<sup class="cite"><a href="#ref-54" title="Source 54">54</a></sup>.
+- **Housing starts (November 2026):** starts were at an annual rate of 1.191 million, down 7.1% from 1.282 million in October, per Census Bureau data<sup class="cite"><a href="#ref-56" title="Source 56">56</a></sup>. October was first reported at 1.309 million<sup class="cite"><a href="#ref-57" title="Source 57">57</a></sup>.
+    - **Single-family starts:** 786,000, down 6.5% from October<sup class="cite"><a href="#ref-56" title="Source 56">56</a></sup>.
+    - **Building permits:** an annual rate of 1.191 million in November, down 8.2% from 1.297 million in October<sup class="cite"><a href="#ref-58" title="Source 58">58</a></sup>.
+- **Import prices (November 2026):** up 0.8% from October, versus a 1.1% rise in October, per the Bureau of Labor Statistics; up 9.7% from November 2025<sup class="cite"><a href="#ref-59" title="Source 59">59</a></sup>.
+    - **Fuel and nonfuel:** import fuel prices fell 0.2% in November, versus a 5.5% rise in October (revised from 3.6%<sup class="cite"><a href="#ref-60" title="Source 60">60</a></sup>); nonfuel import prices rose 0.9%, versus a 0.6% rise in October (revised from 0.8%<sup class="cite"><a href="#ref-60" title="Source 60">60</a></sup>)<sup class="cite"><a href="#ref-59" title="Source 59">59</a></sup>.
+    - **Capital goods:** import prices rose 1.8% in November, the largest monthly rise since monthly changes were first published in January 1989<sup class="cite"><a href="#ref-59" title="Source 59">59</a></sup>.
+    - **Export prices:** down 0.7% in November, versus a 1.3% rise in October (revised from 1.1%<sup class="cite"><a href="#ref-60" title="Source 60">60</a></sup>); up 11.9% from November 2025<sup class="cite"><a href="#ref-59" title="Source 59">59</a></sup>.
+- **Philadelphia Fed manufacturing survey (December 2026):** the general activity index was 2.3, versus 6.3 in November; new orders were 21.5, versus -0.4 in November; prices paid were 51.3, versus 58.2 in November<sup class="cite"><a href="#ref-61" title="Source 61">61</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -343,6 +355,14 @@ In its fiscal fourth quarter (August to October 2026), Toro's net sales rose 9% 
 <li id="ref-51"><a href="https://www.sec.gov/Archives/edgar/data/737758/000073775826000069/ttc-20261031.htm" rel="noopener">Toro Form 10-K for the fiscal year ended Oct. 31, 2026</a> <span class="pub">— Toro via SEC, Dec. 16, 2026</span></li>
 <li id="ref-52"><a href="https://www.canr.msu.edu/news/partnership-drives-turfgrass-excellence-at-msu" rel="noopener">Partnership drives turfgrass excellence at MSU</a> <span class="pub">— Michigan State University (Alex Dardas), June 10, 2026</span></li>
 <li id="ref-53"><a href="https://sports.yahoo.com/articles/nfl-reports-injury-rates-similar-164645748.html" rel="noopener">NFL reports injury rates are similar on turf and natural grass</a> <span class="pub">— ClutchPoints (Jaren Kawada), via Yahoo Sports, Jan. 30, 2026</span></li>
+<li id="ref-54"><a href="https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333" rel="noopener">United States weekly Initial Jobless Claims decline to 181K vs. 194K expected</a> <span class="pub">— FXStreet, Dec. 17, 2026</span></li>
+<li id="ref-55"><a href="https://whbl.com/2026/12/10/us-weekly-jobless-claims-increase-moderately-3/" rel="noopener">US weekly jobless claims increase moderately</a> <span class="pub">— Reuters via WHBL, Dec. 10, 2026</span></li>
+<li id="ref-56"><a href="https://tradingeconomics.com/united-states/housing-starts" rel="noopener">United States Housing Starts</a> <span class="pub">— Trading Economics (U.S. Census Bureau data), Dec. 17, 2026</span></li>
+<li id="ref-57"><a href="https://www.census.gov/construction/nrc/pdf/newresconst_202610.pdf" rel="noopener">Monthly New Residential Construction, October 2026</a> <span class="pub">— U.S. Census Bureau and HUD, Nov. 18, 2026</span></li>
+<li id="ref-58"><a href="https://tradingeconomics.com/united-states/building-permits" rel="noopener">United States Building Permits</a> <span class="pub">— Trading Economics (U.S. Census Bureau data), Dec. 17, 2026</span></li>
+<li id="ref-59"><a href="https://www.bls.gov/news.release/ximpim.nr0.htm" rel="noopener">U.S. Import and Export Price Indexes, November 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Dec. 17, 2026</span></li>
+<li id="ref-60"><a href="https://www.bls.gov/news.release/archives/ximpim_11172026.htm" rel="noopener">U.S. Import and Export Price Indexes, October 2026</a> <span class="pub">— U.S. Bureau of Labor Statistics, Nov. 17, 2026</span></li>
+<li id="ref-61"><a href="https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12" rel="noopener">Manufacturing Business Outlook Survey (MBOS) - December 2026 Report</a> <span class="pub">— Federal Reserve Bank of Philadelphia, Dec. 17, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -362,6 +382,13 @@ In its fiscal fourth quarter (August to October 2026), Toro's net sales rose 9% 
 - **General background (not tied to a cited page):** that leaves use light to make sugar and that grass can draw on stored sugar; that starved grass thins out; that cool-season grasses suit mild temperatures and warm-season grasses suit heat and strong sun; that many garden plants grow from the top; that short grass makes a ball roll faster; that roots need oxygen and that sand keeps gaps between its grains; that artificial turf does not need light, can host events back to back and wears without healing; the team, academy, solar-panel and rain-gauge analogies.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-22" title="Source 22">22</a>,<a href="#ref-23" title="Source 23">23</a></sup>.
 - **Connectors used:** FMP (indexes, Brent, bitcoin, Nvidia, Treasury rates), Alpha Vantage (Micron, bitcoin cross-check), PubMed (the army ant paper); company filings were read directly from www.sec.gov, and Treasury and BEA data from their own sites; Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- Jobless claims figures are the Labor Department's seasonally adjusted figures as reported by FXStreet and matched to a second outlet's report.
+- Housing starts and building permits are seasonally adjusted annual rates from the Census Bureau, taken from Trading Economics; the November levels and percentage changes for total starts and building permits were matched to investingLive's report. investingLive lists October permits as 1.310 million; the section uses 1.297 million, the revised figure Trading Economics shows.
+- Import and export price changes are from the Bureau of Labor Statistics' release; October revisions compare its November 2026 and October 2026 releases.
+- The Philadelphia Fed figures are diffusion indexes from its December 2026 survey report.
+<!-- /econ-notes -->
 
 </details>
 
