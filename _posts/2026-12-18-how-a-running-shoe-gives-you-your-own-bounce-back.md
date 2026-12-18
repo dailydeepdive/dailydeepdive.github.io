@@ -49,9 +49,14 @@ sections:
         - **Quality and guidance:** used-car sales at comparable stores rose 13.5% by number of cars, helped by more competitive pricing and more cars ready to sell, and gross profit per used car slipped $74 to $2,161<sup class="cite"><a href="#ref-11" title="Source 11">11</a></sup>. It now expects that per-car profit to fall by less than $150 in fiscal 2027, versus less than $200 before<sup class="cite"><a href="#ref-11" title="Source 11">11</a></sup>.
 - **Ahead:** the third estimate of third-quarter GDP and November personal income and spending are due Wednesday, Dec. 23, at 8:30 a.m. ET<sup class="cite"><a href="#ref-12" title="Source 12">12</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Current-account deficit widened to $361.4 billion in the third quarter
+<!-- econ-section refs=53-54 -->
 
-*Due at 8:30 a.m. ET today: U.S. international transactions and investment position for the third quarter of 2026 (Bureau of Economic Analysis). This section fills in after the release.*
+
+- **U.S. current account (third quarter of 2026):** the deficit was $361.4 billion, versus $260.0 billion in the second quarter (revised from $246.0 billion), per the Bureau of Economic Analysis; that is $101.4 billion, or 39.0%, wider<sup class="cite"><a href="#ref-53" title="Source 53">53</a></sup>. It equaled 4.4% of GDP, versus 3.2% in the second quarter<sup class="cite"><a href="#ref-53" title="Source 53">53</a></sup>.
+    - **Goods and services:** the goods deficit was $392.2 billion, versus $294.8 billion in the second quarter; the services surplus was $93.5 billion, versus $90.9 billion<sup class="cite"><a href="#ref-54" title="Source 54">54</a></sup>. The bureau says the wider current-account deficit mostly reflected the larger goods deficit<sup class="cite"><a href="#ref-53" title="Source 53">53</a></sup>.
+    - **Money in and out:** exports and income received from foreign residents fell $9.6 billion from the second quarter to $1.44 trillion; imports and income paid to foreign residents rose $91.9 billion to $1.80 trillion<sup class="cite"><a href="#ref-53" title="Source 53">53</a></sup>.
+    - **Net international investment position:** -$23.18 trillion at the end of the third quarter, versus -$22.43 trillion at the end of the second quarter (revised from -$22.42 trillion)<sup class="cite"><a href="#ref-53" title="Source 53">53</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -340,6 +345,8 @@ In its fiscal second quarter (September to November 2026), Nike's revenue fell 1
 <li id="ref-50"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10356879" rel="noopener">Bone Stress Injuries in Runners Using Carbon Fiber Plate Footwear</a> <span class="pub">— Tenforde et al., Sports Medicine, 2023</span></li>
 <li id="ref-51"><a href="https://www.benzinga.com/content/64279945/nike-q2-2027-earnings-call-complete-transcript" rel="noopener">Nike Q2 2027 Earnings Call: Complete Transcript</a> <span class="pub">— Benzinga, Dec. 17, 2026</span></li>
 <li id="ref-52"><a href="https://therunningchannel.com/world-marathon-majors-2027/" rel="noopener">World Marathon Major Dates For 2027</a> <span class="pub">— The Running Channel (Mark Dredge), Nov. 10, 2026</span></li>
+<li id="ref-53"><a href="https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026" rel="noopener">U.S. International Transactions and Investment Position, 3rd Quarter 2026</a> <span class="pub">— U.S. Bureau of Economic Analysis, Dec. 18, 2026</span></li>
+<li id="ref-54"><a href="https://www.bea.gov/sites/default/files/2026-12/ita-iip326-hist.pdf" rel="noopener">U.S. International Transactions, 3rd Quarter 2026: Historical Comparisons</a> <span class="pub">— U.S. Bureau of Economic Analysis, Dec. 18, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -359,6 +366,11 @@ In its fiscal second quarter (September to November 2026), Nike's revenue fell 1
 - **General background (not tied to a cited page):** that a shoe has no energy source of its own; that tendons stretch and snap back and muscles burn fuel to hold them tight; that a spring that barely gives stores little and that a thicker layer has more room to sink; the old recipe for racing shoes (thin, firm and light) and the new one (thick, soft and light); how squashed bubbles store energy; that gas swells into bubbles when pressure drops; that memory foam returns little; that feet stop and start with each step; the size of a joule, the weight of a deck of cards and the width of a hair; what the Riemann hypothesis is about and that much mathematics assumes it; the bank, rubber-band, spring and soda analogies.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-24" title="Source 24">24</a>,<a href="#ref-25" title="Source 25">25</a></sup>.
 - **Connectors used:** FMP (indexes, Brent, bitcoin, Nvidia, Treasury rates), Alpha Vantage (Nvidia, Moderna, bitcoin cross-check) and PubMed (the Science papers and most of the shoe studies, linked by DOI); company filings were read directly from www.sec.gov, and Treasury and BEA data from their own sites; Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- Current-account figures are the Bureau of Economic Analysis' seasonally adjusted quarterly figures; the investment position is not seasonally adjusted.
+- The bureau's release gives the widening of the current-account deficit as $101.4 billion, while its data page gives $101.5 billion. The section uses the release's figure; the bureau's historical comparisons table lists the change as $101.449 billion.
+<!-- /econ-notes -->
 
 </details>
 
