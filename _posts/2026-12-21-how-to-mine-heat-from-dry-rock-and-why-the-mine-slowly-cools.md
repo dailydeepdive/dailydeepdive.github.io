@@ -42,9 +42,13 @@ sections:
 - **Oil:** February Brent, which settled at $90.02 on Friday, was up 0.6% at $90.57 a barrel early in the Asian day on Monday, The Nation, a Thai newspaper, reported<sup class="cite"><a href="#ref-5" title="Source 5">5</a></sup>. In early London trading, Investing.com quoted Brent down 0.33% at $87.51 and WTI down 0.25% at $80.47<sup class="cite"><a href="#ref-6" title="Source 6">6</a></sup>. Our read: its Brent quote appears to track a later contract, since it implies a previous price of about $87.80 (my own arithmetic).
 - **Ahead:** the third estimate of third-quarter GDP and November personal income and spending, which includes the PCE price index, are due Wednesday, Dec. 23, at 8:30 a.m. ET<sup class="cite"><a href="#ref-7" title="Source 7">7</a></sup>. U.S. stock markets close early, at 1 p.m. ET, on Thursday and stay shut on Friday for Christmas<sup class="cite"><a href="#ref-8" title="Source 8">8</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Chicago Fed National Activity Index was -0.15 in November
+<!-- econ-section refs=62-64 -->
 
-*Due at 8:30 a.m. ET today: Chicago Fed National Activity Index for November 2026 (Federal Reserve Bank of Chicago). This section fills in after the release.*
+
+- **Chicago Fed National Activity Index (November 2026):** -0.15, versus 0.00 in October, which was revised from the -0.06 first reported, per Trading Economics and TokenPost, citing the Federal Reserve Bank of Chicago<sup class="cite"><a href="#ref-62" title="Source 62">62</a>,<a href="#ref-63" title="Source 63">63</a></sup>.
+    - **Three-month moving average:** -0.05 in November, versus -0.02 in October<sup class="cite"><a href="#ref-62" title="Source 62">62</a>,<a href="#ref-63" title="Source 63">63</a></sup>. The October average was first reported as -0.05, per Advisor Perspectives<sup class="cite"><a href="#ref-64" title="Source 64">64</a></sup>.
+    - **Contributions by category, November versus October:** production -0.12, versus -0.05; employment -0.02, versus +0.07; sales, orders and inventories 0.00, versus +0.04; personal consumption and housing -0.02, versus -0.06<sup class="cite"><a href="#ref-62" title="Source 62">62</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -355,6 +359,9 @@ In its latest reported quarter (July to September 2026), revenue was $116,000, v
 <li id="ref-59"><a href="https://www.nationthailand.com/news/world/40074805" rel="noopener">Brent rises 6.2% in week to Dec 18 after tanker attacks</a> <span class="pub">— The Nation (Thailand), Dec. 19, 2026</span></li>
 <li id="ref-60"><a href="https://investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046" rel="noopener">Oil slips but Middle East tanker attacks reboot risk premium</a> <span class="pub">— Reuters (Shadia Nasralla), via Investing.com, Dec. 18, 2026</span></li>
 <li id="ref-61"><a href="https://www.alphavantage.co/documentation/" rel="noopener">Alpha Vantage DIGITAL_CURRENCY_DAILY (BTC/USD), Dec. 17-20, 2026</a> <span class="pub">— Alpha Vantage</span></li>
+<li id="ref-62"><a href="https://tradingeconomics.com/united-states/chicago-fed-national-activity-index" rel="noopener">United States Chicago Fed National Activity Index</a> <span class="pub">— Trading Economics, December 21, 2026</span></li>
+<li id="ref-63"><a href="https://www.tokenpost.com/news/insights/79660" rel="noopener">Chicago Fed National Activity Index Falls to -0.15 in November</a> <span class="pub">— TokenPost, December 21, 2026</span></li>
+<li id="ref-64"><a href="https://www.advisorperspectives.com/dshort/updates/2026/11/24/cfnai-chicago-fed-national-activity-index-economic-growth-october-2026" rel="noopener">Chicago Fed National Activity Index: Economic Growth Decreased in October</a> <span class="pub">— Jennifer Nash, Advisor Perspectives, November 24, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -383,6 +390,11 @@ In its latest reported quarter (July to September 2026), revenue was $116,000, v
 - **General background (not tied to a cited page):** that rock conducts heat slowly and that heat spreads with the square root of time; Fourier's law and the efficiency ceiling for heat engines; that raising the pressure in a fault lets it slip more easily; that natural geothermal fields need heat, water and open cracks together; that longer wells touch more rock and wider pipe carries more water; that deeper drilling costs more and is harder on tools; that water becomes a dense, gas-like fluid at high enough heat and pressure; that axolotls are salamanders that regrow limbs; that the NHL plays some games abroad; the wattage of an old light bulb; the brick and kettle comparisons; the plain-words definitions in the Key terms table.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-20" title="Source 20">20</a>,<a href="#ref-21" title="Source 21">21</a></sup>.
 - **Connectors used:** FMP (indexes, Brent, bitcoin, Treasury rates, futures), Alpha Vantage (bitcoin cross-check) and PubMed (the axolotl paper, linked by DOI); Fervo's filings were read directly from www.sec.gov, and Treasury and BEA data from their own sites; Hanging Context, with provenance by Synorb, served as a lead source.
+
+<!-- econ-notes -->
+- The Chicago Fed National Activity Index figures are from the Federal Reserve Bank of Chicago's December 21 release as reported by Trading Economics and TokenPost. Both give -0.15 for November, a revised 0.00 for October, and three-month averages of -0.05 for November and -0.02 for October.
+- The category contributions are as Trading Economics reported them; they are rounded, so they may not add exactly to the index. The first-reported October three-month average is from Advisor Perspectives' November 24 article.
+<!-- /econ-notes -->
 
 </details>
 
