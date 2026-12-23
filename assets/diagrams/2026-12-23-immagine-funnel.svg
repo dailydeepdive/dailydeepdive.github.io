@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350">
+<rect width="720" height="350" fill="#f7f4ed"/>
+<text x="24" y="32" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#16202b" font-weight="bold">iMMagine-1: from enrollment to response</text>
+<rect x="24" y="56" width="464.40000000000003" height="34" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<text x="32" y="79" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#16202b" font-weight="bold">129</text>
+<text x="498.40000000000003" y="72" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#16202b" font-weight="normal">Enrolled</text>
+<rect x="24" y="106" width="424.8" height="34" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<text x="32" y="129" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#16202b" font-weight="bold">118</text>
+<text x="458.8" y="122" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#16202b" font-weight="normal">Lymphodepleted</text>
+<rect x="24" y="156" width="421.2" height="34" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<text x="32" y="179" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#16202b" font-weight="bold">117</text>
+<text x="455.2" y="172" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#16202b" font-weight="normal">Infused</text>
+<text x="455.2" y="189" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#0e6b8c" font-weight="normal">91% of enrolled</text>
+<rect x="24" y="206" width="403.2" height="34" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<text x="32" y="229" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#16202b" font-weight="bold">112</text>
+<text x="437.2" y="222" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#16202b" font-weight="normal">Responded</text>
+<text x="437.2" y="239" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#0e6b8c" font-weight="normal">96% of infused</text>
+<rect x="24" y="256" width="320.40000000000003" height="34" fill="#0e6b8c" stroke="#16202b" stroke-width="2"/>
+<text x="32" y="279" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold">89</text>
+<text x="354.40000000000003" y="272" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#16202b" font-weight="normal">Complete or stringent complete response</text>
+<text x="354.40000000000003" y="289" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#0e6b8c" font-weight="normal">76% of infused</text>
+<text x="24" y="318" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#16202b" font-weight="normal">Counts from OncLive and Kite (Dec. 12, 2026). Percentages: 117/129, 112/117, 89/117.</text>
+</svg>
