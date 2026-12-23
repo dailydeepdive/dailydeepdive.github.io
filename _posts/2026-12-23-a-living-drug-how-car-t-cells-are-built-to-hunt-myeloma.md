@@ -126,27 +126,25 @@ sections:
 
 *Every fact here comes from the deep dive below and its sources.*
 
-So here's something cool. On Dec. 22, Gilead said the Food and Drug Administration had approved a new treatment called Zenddmya, known in trials as anito-cel. It's for adults with a cancer called multiple myeloma that has come back or stopped responding after three or more earlier rounds, or "lines," of treatment. And the treatment is made from the patient's own immune cells.
+What if a cancer treatment could be made from the patient's own cells? That is the idea behind Zenddmya, known during testing as anito-cel. On Dec. 22, the drug company Gilead said the Food and Drug Administration (FDA) had approved it for adults with multiple myeloma that has come back, or stopped responding, after three or more earlier rounds of treatment, which doctors call "lines."
 
-First, the cancer. Multiple myeloma starts in plasma cells. Those are white blood cells that normally help you fight infections by making antibodies, and they live in your bone marrow, the soft inside part of certain bones.
+Multiple myeloma is a cancer of plasma cells. These are white blood cells that normally help fight infection by making antibodies, and they live in the bone marrow, the soft inner part of certain bones.
 
-Now meet your T cells. They're white blood cells that check out other cells and kill the ones they recognize as dangerous. Think of them as security guards who check ID badges. This treatment bolts a new badge reader onto each guard and wires it straight to the alarm. The reader is called a CAR, short for chimeric antigen receptor. That's why you'll hear the name "CAR T."
+The treatment works through a different kind of white blood cell, the T cell. T cells inspect other cells and kill the ones they recognize as dangerous, much like security guards checking ID badges. Zenddmya gives each guard a new badge reader and wires it to the alarm. The reader is called a chimeric antigen receptor, or CAR ("chimeric" because it is assembled from parts of different proteins), which is where the name "CAR T" comes from. The badge it looks for is a protein called BCMA. It sits on plasma cells, and cancerous ones carry more of it than healthy ones.
 
-The badge it looks for is a protein called BCMA, which sits on plasma cells, including the cancerous ones, and the cancerous ones have more of it.
+Making the treatment takes several steps. Doctors first collect the patient's white blood cells. In a lab, the T cells are given the gene, or set of genetic instructions, for the new reader and are grown into large numbers. The patient also gets a short course of chemotherapy that helps the new cells expand. Then the cells go back into the patient as a single infusion, or drip into a vein: one bag, given once.
 
-Here's how it goes. Doctors collect the patient's white blood cells. In a lab, the T cells get the instructions for the new reader and are grown into large numbers. The patient gets some chemotherapy that helps the new cells expand, and then the cells go back in through a single infusion.
+CAR T is often called a "living drug" because these cells multiply after they find their target. The new gene becomes part of their DNA, so every copy has the badge reader too.
 
-The wild part is that this medicine is alive. When the new cells find their target, they multiply. The instructions are built into their DNA, so the copies get the badge reader too. That's why people call it a "living drug."
+That same strength can cause harm. The multiplying cells can set off a flood of immune signals that brings high fevers and steep drops in blood pressure, a reaction called cytokine release syndrome. The brain can be affected as well, causing confusion, sleepiness or trouble speaking. In the main trial, cytokine release syndrome occurred in 85% of patients, usually in its mildest form, and one patient died from it. Zenddmya also carries a boxed warning, the FDA's most prominent kind, which includes a risk of new T-cell cancers. Patients should be monitored for life for new cancers.
 
-But a loud alarm can cause trouble. The immune system can release a flood of signals that causes high fevers and a drop in blood pressure. The brain can be affected too, with things like confusion or sleepiness. In the main trial, the fever-and-pressure reaction happened in 85% of patients, mostly the mildest kind, and one patient died from it. There's also a warning about a risk of new T-cell cancers, so patients are supposed to be watched for life.
+What sets this treatment apart is its binder, the part of the reader that grabs the badge. It is a small, man-made protein designed to latch onto BCMA and then let go. An earlier therapy of this type has been linked to parkinsonism, a movement disorder that resembles Parkinson's disease. Gilead says there have been no reports of it in more than 400 patients given Zenddmya. Whether the binder is the reason remains an open question.
 
-What makes this one different is the part that grabs the badge. It's a small, man-made protein, designed to latch onto BCMA and then let go. Gilead says there have been no reports of parkinsonism (a movement problem like Parkinson's disease) across more than 400 patients dosed. That problem has been reported with an earlier treatment of this type. Whether the new grabbing part is the reason is still an open question.
+How well did it work? In the latest update of the main trial, 96% of the 117 patients treated responded, meaning signs of their cancer fell, and 76% had a complete response, meaning standard tests could no longer detect the cancer, although the FDA's own summary gives a lower figure of 61%. The benefit did not always last. By about 26.5 months, half of the patients had seen their cancer start growing again or had died.
 
-Did it work? In the main trial, 96% of the 117 patients who got it responded to the treatment. But half the patients had their cancer get worse, or had died, by about 26.5 months.
+Gilead owns the drug through its purchase of a company called Arcellx, and Gilead's cell therapy unit, Kite, makes it and has authorized about 200 locations where patients will receive it.
 
-Where does Gilead fit in? Gilead owns the drug because it bought a company called Arcellx; its Kite unit makes it, and patients get it at Kite-authorized centers.
-
-Why it matters: this is a one-time treatment built from a patient's own cells for people whose cancer keeps coming back, but it has a list price of $618,000, and the approval is an early "accelerated" one, so keeping it may depend on a confirmatory trial.
+Why it matters: people whose myeloma keeps returning now have another one-time treatment, but its list price is $618,000. The approval is also an "accelerated" one, granted early on the strength of how many patients responded and for how long, so keeping it may depend on a further trial that confirms the benefit.
 
 </details>
 
