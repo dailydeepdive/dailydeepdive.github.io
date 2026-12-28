@@ -40,9 +40,13 @@ sections:
 - **Futures before the open (Monday morning):** At 4:19 a.m. ET, E-mini S&P 500 futures traded at 7,455.75, down 0.51% from the previous close of 7,494.25, per an FMP quote<sup class="cite"><a href="#ref-3" title="Source 3">3</a></sup>. The quote came after Trump announced U.S. strikes on Cuba early Monday (see Politics and world).
 - **Ahead:** Weekly jobless claims are due Thursday, Dec. 31, at 8:30 a.m. ET, and U.S. stock and bond markets close on Friday, Jan. 1, for New Year's Day<sup class="cite"><a href="#ref-4" title="Source 4">4</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): November goods trade deficit at $162.7 billion; wholesale inventories up 0.2%
+<!-- econ-section refs=46-48 -->
 
-*Due at 8:30 a.m. ET today: the Census Bureau's advance economic indicators for November 2026 (the goods trade balance and wholesale and retail inventories). This section fills in after the release.*
+
+- **Goods trade balance (November, advance):** a deficit of $162.7 billion, versus a revised $149.7 billion in October, per the Census Bureau's advance report<sup class="cite"><a href="#ref-46" title="Source 46">46</a>,<a href="#ref-47" title="Source 47">47</a></sup>. Goods exports fell 3.0% from October to $210.9 billion, and goods imports rose 1.8% to $373.6 billion<sup class="cite"><a href="#ref-46" title="Source 46">46</a>,<a href="#ref-47" title="Source 47">47</a></sup>. Capital goods imports rose 5.2% from October to $181.5 billion<sup class="cite"><a href="#ref-46" title="Source 46">46</a></sup>.
+- **Wholesale inventories (November, advance):** up 0.2% from October, versus a 1.1% rise in October<sup class="cite"><a href="#ref-47" title="Source 47">47</a>,<a href="#ref-48" title="Source 48">48</a></sup>.
+- **Retail inventories (November, advance):** down 0.1% from October to $891.6 billion; excluding motor vehicles and parts, down 0.3% from October<sup class="cite"><a href="#ref-47" title="Source 47">47</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -351,6 +355,9 @@ In the third quarter (July to September 2026), revenue was $267.8 million, up 73
 <li id="ref-43"><a href="https://home.treasury.gov/api/rates/daily_treasury_yield_curve/current.json" rel="noopener">Daily Treasury Par Yield Curve Rates, latest day (Dec. 24, 2026)</a> <span class="pub">— U.S. Department of the Treasury</span></li>
 <li id="ref-44"><a href="https://edgeconsultancykw.com/gold-update-24-december-2026/" rel="noopener">Gold Update 24 December: COMEX Gold Futures Settle 0.8% Higher in Shortened Session</a> <span class="pub">— The Edge (Kuwait), Dec. 24, 2026</span></li>
 <li id="ref-45"><a href="https://www.alphavantage.co/documentation/" rel="noopener">Alpha Vantage DIGITAL_CURRENCY_DAILY (BTC/USD), Dec. 26-27, 2026</a> <span class="pub">— Alpha Vantage</span></li>
+<li id="ref-46"><a href="https://www.actionforex.com/live-comments/665256-us-goods-trade-deficit-widens-to-usd-162-7b-as-capital-goods-imports-surge/" rel="noopener">US Goods Trade Deficit Widens to USD 162.7B as Capital Goods Imports Surge</a> <span class="pub">— ActionForex, Dec. 28, 2026</span></li>
+<li id="ref-47"><a href="https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/" rel="noopener">US goods trade deficit widens to $162.7B in November, the widest on record</a> <span class="pub">— StockAnalysis, Dec. 28, 2026</span></li>
+<li id="ref-48"><a href="https://tradingeconomics.com/united-states/wholesale-inventories" rel="noopener">United States Wholesale Inventories</a> <span class="pub">— Trading Economics, Dec. 28, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -371,6 +378,12 @@ In the third quarter (July to September 2026), revenue was $267.8 million, up 73
 - **General background (not tied to a cited page):** that an orbiting object is falling while moving sideways fast enough to keep missing the ground; that gravity and air slow a climbing rocket; the skateboard and cart comparisons; what thrust is; that specific impulse in seconds is the time a kilogram of propellant could hold up its own weight; e and natural logarithms; that a nozzle is the bell-shaped exhaust opening; that hypersonic means more than five times the speed of sound; that a rideshare flight carries many satellites; what a tank dome is; that carbon composite is used in racing bikes; the length of a soccer pitch; that a point streak counts games with a goal or assist; that a lighter tank leaves less mass to push.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-16" title="Source 16">16</a>,<a href="#ref-17" title="Source 17">17</a></sup>.
 - **Connectors used:** FMP (indexes, VIX, Treasury rates, gold, bitcoin, futures) and Alpha Vantage (bitcoin); Rocket Lab's filings were read directly from www.sec.gov, and Treasury data from its own site; Hanging Context, with provenance by Synorb, served as a lead for weekend sports results.
+
+<!-- econ-notes -->
+- The 8:30 a.m. figures are advance estimates from the U.S. Census Bureau for November 2026, released Dec. 28, per ActionForex (trade), StockAnalysis (trade and inventories) and Trading Economics (wholesale inventories).
+- October's $149.7 billion goods deficit is the revised figure, as stated by ActionForex and StockAnalysis. October's wholesale inventory change (1.1%) is as stated by StockAnalysis and Trading Economics.
+- Month-over-month changes are as the sources state them; none were computed here.
+<!-- /econ-notes -->
 
 </details>
 
