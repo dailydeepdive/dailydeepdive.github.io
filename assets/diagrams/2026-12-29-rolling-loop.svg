@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+<rect width="720" height="430" fill="#f7f4ed"/>
+<circle cx="520" cy="290" r="105" fill="none" stroke="#16202b" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="520" y="295" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">spinning drum: its gaps</text>
+<text x="520" y="313" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">shape waves that grow</text>
+<text x="520" y="331" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">toward the lens</text>
+<path d="M690,170 L670,170 Q640,150 610,170 L590,170 Q560,134 530,170 L500,170 Q470,114 440,170 L415,170 Q385,90 355,170 L350,170 L250,170 L30,170" fill="none" stroke="#0e6b8c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="250" y="164" width="100" height="12" fill="#8fd3ea" stroke="#0e6b8c" stroke-width="2"/>
+<circle cx="258" cy="184" r="5" fill="#16202b"/>
+<circle cx="342" cy="184" r="5" fill="#16202b"/>
+<rect x="270" y="90" width="60" height="50" rx="8" fill="#16202b"/>
+<text x="300.0" y="121" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#f7f4ed" text-anchor="middle">lens</text>
+<text x="300.0" y="75" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">light passes through to the screen</text>
+<line x1="300.0" y1="230" x2="300.0" y2="190" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<text x="300.0" y="250" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">one frame held still:</text>
+<text x="300.0" y="268" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">pins line it up, a vacuum</text>
+<text x="300.0" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">holds it flat against the lens</text>
+<line x1="680" y1="130" x2="610" y2="130" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<path d="M620,123 L610,130 L620,137" fill="none" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">film in</text>
+<line x1="200" y1="130" x2="130" y2="130" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<path d="M140,123 L130,130 L140,137" fill="none" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<text x="150" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">film out</text>
+<text x="360.0" y="30" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#16202b" text-anchor="middle">The rolling loop: waves carry the film; each frame pauses at the lens</text>
+<text x="360.0" y="418" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">Simplified illustration, not to scale.</text>
+</svg>

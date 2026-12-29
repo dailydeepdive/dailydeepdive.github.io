@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<rect width="720" height="440" fill="#f7f4ed"/>
+<path d="M190,320 L32.7,100 L347.3,100 Z" fill="#8fd3ea" fill-opacity="0.55" stroke="none"/>
+<line x1="190" y1="320" x2="32.7" y2="100" stroke="#0e6b8c" stroke-width="2" stroke-linecap="round"/>
+<line x1="190" y1="320" x2="347.3" y2="100" stroke="#0e6b8c" stroke-width="2" stroke-linecap="round"/>
+<line x1="32.7" y1="100" x2="347.3" y2="100" stroke="#16202b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="190" cy="320" r="9" fill="#16202b"/>
+<text x="190" y="350" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">viewer</text>
+<text x="190.0" y="230" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#16202b" text-anchor="middle">71°</text>
+<text x="190" y="82" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#16202b" text-anchor="middle">IMAX screen (1.43:1)</text>
+<text x="190" y="375" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">one screen height away</text>
+<path d="M540,320 L482.3,100 L597.7,100 Z" fill="#8fd3ea" fill-opacity="0.55" stroke="none"/>
+<line x1="540" y1="320" x2="482.3" y2="100" stroke="#0e6b8c" stroke-width="2" stroke-linecap="round"/>
+<line x1="540" y1="320" x2="597.7" y2="100" stroke="#0e6b8c" stroke-width="2" stroke-linecap="round"/>
+<line x1="482.3" y1="100" x2="597.7" y2="100" stroke="#16202b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="540" cy="320" r="9" fill="#16202b"/>
+<text x="540" y="350" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">viewer</text>
+<text x="637.7" y="230" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#16202b" text-anchor="middle">29°</text>
+<text x="540" y="82" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#16202b" text-anchor="middle">65-inch TV</text>
+<text x="540" y="375" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">9 feet away</text>
+<text x="540" y="395" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">(round-number illustration)</text>
+<text x="360.0" y="428" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b" text-anchor="middle">Seen from above. Angles are true; the two setups are not to the same scale.</text>
+</svg>
