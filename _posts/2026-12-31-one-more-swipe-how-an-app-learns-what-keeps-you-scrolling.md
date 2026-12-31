@@ -41,9 +41,11 @@ sections:
 - **Oil:** Brent fell 2.6% to $87.03 and U.S. benchmark WTI fell 3.26% to $76.36 after the Energy Information Administration said commercial crude inventories rose 5 million barrels to 428.3 million in the week ending Dec. 25; analysts polled by Reuters had expected a 2.1 million-barrel drop, The Nation reported<sup class="cite"><a href="#ref-4" title="Source 4">4</a></sup>.
 - **Ahead:** U.S. markets are closed Friday for New Year's Day<sup class="cite"><a href="#ref-5" title="Source 5">5</a></sup>.
 
-### Economic data (8:30 a.m. ET)
+### Economic data (8:30 a.m. ET): Initial jobless claims rise to 188,000
+<!-- econ-section refs=46-49 -->
 
-*Due at 8:30 a.m. ET today: weekly initial jobless claims (Labor Department, week ending Dec. 26). This section fills in after the release.*
+
+- **Weekly jobless claims (week ending Dec. 26):** Initial claims for unemployment benefits were 188,000, versus a revised 182,000 the week before (week ending Dec. 19; first reported as 181,000), according to Labor Department figures reported by Trading Economics and RTTNews<sup class="cite"><a href="#ref-46" title="Source 46">46</a>,<a href="#ref-48" title="Source 48">48</a></sup>. The four-week average of initial claims was 186,250, versus 184,500 the week before (week ending Dec. 19)<sup class="cite"><a href="#ref-48" title="Source 48">48</a>,<a href="#ref-49" title="Source 49">49</a></sup>. Continuing claims were 1.637 million in the week ending Dec. 19, versus a revised 1.638 million in the week ending Dec. 12<sup class="cite"><a href="#ref-47" title="Source 47">47</a>,<a href="#ref-49" title="Source 49">49</a></sup>.
 
 ## Politics and world: facts only
 {: #politics-and-world}
@@ -364,6 +366,10 @@ In its third quarter (July to September 2026), Snap's revenue was $1,722 million
 <li id="ref-43"><a href="https://home.treasury.gov/api/rates/daily_treasury_yield_curve/current.json" rel="noopener">Daily Treasury Par Yield Curve Rates, latest day (Dec. 30, 2026)</a> <span class="pub">— U.S. Department of the Treasury</span></li>
 <li id="ref-44"><a href="https://www.thestar.com.my/news/world/2026/12/30/crude-futures-settle-lower" rel="noopener">Crude futures settle lower</a> <span class="pub">— Xinhua, via The Star (Malaysia), Dec. 30, 2026 (Tuesday's settlements)</span></li>
 <li id="ref-45"><a href="https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm" rel="noopener">Upcoming economic releases, week of Dec. 28, 2026</a> <span class="pub">— TD Economics, Dec. 24, 2026</span></li>
+<li id="ref-46"><a href="https://tradingeconomics.com/united-states/jobless-claims" rel="noopener">United States Initial Jobless Claims</a> <span class="pub">— Trading Economics, Dec 31, 2026</span></li>
+<li id="ref-47"><a href="https://tradingeconomics.com/united-states/continuing-jobless-claims" rel="noopener">United States Continuing Jobless Claims</a> <span class="pub">— Trading Economics, Dec 31, 2026</span></li>
+<li id="ref-48"><a href="https://www.finanzen.ch/nachrichten/zinsen/u-s-weekly-jobless-claims-rise-to-188-000-1036857274" rel="noopener">U.S. Weekly Jobless Claims Rise To 188,000</a> <span class="pub">— RTTNews (via finanzen.ch), Dec 31, 2026</span></li>
+<li id="ref-49"><a href="https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/" rel="noopener">US Initial Jobless Claims Rise to 188k, but Continuing Claims Extend Decline</a> <span class="pub">— ActionForex, Dec 31, 2026</span></li>
 </ol>
 
 <details class="dd-collapse dd-notes" markdown="1">
@@ -381,6 +387,11 @@ In its third quarter (July to September 2026), Snap's revenue was $1,722 million
 - **General background (not tied to a cited page):** what dopamine is and what it means for a nerve cell to fire; the simple form of the Rescorla-Wagner learning rule (new expectation = old + learning rate × surprise); that models like X's are trained on past engagement data; what autoplay is; what bellwether trials and preliminary findings are; what long-read sequencing and transcripts are; that the bottom of a page acts as a natural stopping point; what a transformer model is.
 - **Spaced repetition:** summaries of earlier deep dives, with figures as those briefings reported them<sup class="cite"><a href="#ref-16" title="Source 16">16</a>,<a href="#ref-17" title="Source 17">17</a></sup>.
 - **Connectors used:** FMP (indexes, Treasury rates, bitcoin) and Alpha Vantage (bitcoin, Nvidia, Snap); PubMed for the two Science papers. Snap's filings were read directly from www.sec.gov and Treasury data from its own site.
+
+<!-- econ-notes -->
+- Jobless claims figures are from the U.S. Department of Labor's weekly release of Dec. 31, 2026, as reported by Trading Economics and RTTNews (both name the department) and ActionForex (whose comment links to the release); initial claims are for the week ending Dec. 26 and continuing claims for the week ending Dec. 19. The cited sources agree on each figure shown.
+- Prior-week comparisons use the revised figures in this week's release: initial claims for the week ending Dec. 19 were first reported as 181,000 and revised to 182,000; continuing claims for the week ending Dec. 12 were first reported as 1.652 million and revised to 1.638 million (Trading Economics' calendar).
+<!-- /econ-notes -->
 
 </details>
 
