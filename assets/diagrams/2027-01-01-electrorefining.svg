@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460">
+<rect width="720" height="460" fill="#f7f4ed"/>
+<text x="24" y="32" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#16202b">Inside an electrorefining tank</text>
+<path d="M205 110 L205 70 L515 70 L515 110" fill="none" stroke="#16202b" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="330" y="52" width="60" height="36" rx="4" fill="#f7f4ed" stroke="#16202b" stroke-width="2"/>
+<text x="360" y="76" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b">0.3 V</text>
+<text x="215" y="64" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#16202b">+</text>
+<text x="495" y="64" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#16202b">−</text>
+<path d="M120 120 L120 400 L600 400 L600 120" fill="none" stroke="#16202b" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="122" y="150" width="476" height="248" fill="#8fd3ea" opacity="0.45"/>
+<text x="360" y="392" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">Copper sulfate and sulfuric acid</text>
+<rect x="180" y="110" width="50" height="230" fill="#b07a4f" stroke="#16202b" stroke-width="2"/>
+<rect x="500" y="110" width="12" height="230" fill="#0e6b8c" stroke="#16202b" stroke-width="2"/>
+<path d="M245 190 L480 190" stroke="#0e6b8c" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M472 184 L482 190 L472 196" fill="none" stroke="#0e6b8c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="362" y="183" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0e6b8c">Cu²⁺</text>
+<path d="M245 240 L480 240" stroke="#0e6b8c" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M472 234 L482 240 L472 246" fill="none" stroke="#0e6b8c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="362" y="233" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0e6b8c">Cu²⁺</text>
+<path d="M245 290 L480 290" stroke="#0e6b8c" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M472 284 L482 290 L472 296" fill="none" stroke="#0e6b8c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="362" y="283" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0e6b8c">Cu²⁺</text>
+<circle cx="300" cy="330" r="9" fill="#f7f4ed" stroke="#16202b" stroke-width="2"/>
+<text x="300" y="334" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#16202b">Ni</text>
+<circle cx="420" cy="340" r="9" fill="#f7f4ed" stroke="#16202b" stroke-width="2"/>
+<text x="420" y="344" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#16202b">Ni</text>
+<circle cx="430" cy="212" r="9" fill="#f7f4ed" stroke="#16202b" stroke-width="2"/>
+<text x="430" y="216" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#16202b">Ni</text>
+<circle cx="175" cy="375" r="4" fill="#c9a227" stroke="#16202b" stroke-width="1"/>
+<circle cx="190" cy="383" r="4" fill="#c9a227" stroke="#16202b" stroke-width="1"/>
+<circle cx="205" cy="372" r="4" fill="#c9a227" stroke="#16202b" stroke-width="1"/>
+<circle cx="220" cy="384" r="4" fill="#c9a227" stroke="#16202b" stroke-width="1"/>
+<circle cx="235" cy="376" r="4" fill="#c9a227" stroke="#16202b" stroke-width="1"/>
+<circle cx="198" cy="364" r="4" fill="#c9a227" stroke="#16202b" stroke-width="1"/>
+<circle cx="228" cy="366" r="4" fill="#c9a227" stroke="#16202b" stroke-width="1"/>
+<path d="M205 345 L205 358" stroke="#16202b" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="24" y="140" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#16202b">Anode</text>
+<text x="24" y="158" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">impure slab,</text>
+<text x="24" y="176" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">about 99%</text>
+<text x="24" y="194" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">copper</text>
+<text x="612" y="140" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0e6b8c">Cathode</text>
+<text x="612" y="158" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">pure copper</text>
+<text x="612" y="176" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0e6b8c">99.99%</text>
+<text x="24" y="430" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">Gold and silver sink to the bottom as slime</text>
+<path d="M170 418 L190 392" stroke="#16202b" stroke-width="1.5" stroke-linecap="round"/>
+<text x="696" y="430" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">Nickel dissolves but stays in the liquid</text>
+<path d="M440 418 L422 352" stroke="#16202b" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24" y="452" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#16202b">Simplified illustration; real tanks hold many anodes and cathodes side by side</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420">
+<rect width="720" height="420" fill="#f7f4ed"/>
+<text x="24" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#16202b">One ton of ore, stripped down to its 5 kg of copper</text>
+<text x="24" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">Block size shows total mass (log scale); the teal part is the share that is copper</text>
+<rect x="26.0" y="192.0" width="108.0" height="108.0" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<rect x="26.0" y="297.0" width="108.0" height="3.0" fill="#0e6b8c"/>
+<rect x="26.0" y="192.0" width="108.0" height="108.0" fill="none" stroke="#16202b" stroke-width="2"/>
+<text x="80.0" y="324" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b">Ore</text>
+<text x="80.0" y="344" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">1,000 kg</text>
+<text x="80.0" y="364" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c">0.5% copper</text>
+<path d="M131.0 288 l16 0 M142.0 283 l5 5 l-5 5" fill="none" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="169.9" y="255.8" width="44.2" height="44.2" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<rect x="169.9" y="287.6" width="44.2" height="12.4" fill="#0e6b8c"/>
+<rect x="169.9" y="255.8" width="44.2" height="44.2" fill="none" stroke="#16202b" stroke-width="2"/>
+<text x="192.0" y="324" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b">Concentrate</text>
+<text x="192.0" y="344" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">17.9 kg</text>
+<text x="192.0" y="364" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c">28% copper</text>
+<path d="M243.0 288 l16 0 M254.0 283 l5 5 l-5 5" fill="none" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="288.0" y="267.9" width="32.1" height="32.1" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<rect x="288.0" y="280.7" width="32.1" height="19.3" fill="#0e6b8c"/>
+<rect x="288.0" y="267.9" width="32.1" height="32.1" fill="none" stroke="#16202b" stroke-width="2"/>
+<text x="304.0" y="324" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b">Matte</text>
+<text x="304.0" y="344" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">8.3 kg</text>
+<text x="304.0" y="364" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c">60% copper</text>
+<path d="M355.0 288 l16 0 M366.0 283 l5 5 l-5 5" fill="none" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="403.8" y="275.7" width="24.3" height="24.3" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<rect x="403.8" y="276.2" width="24.3" height="23.8" fill="#0e6b8c"/>
+<rect x="403.8" y="275.7" width="24.3" height="24.3" fill="none" stroke="#16202b" stroke-width="2"/>
+<text x="416.0" y="324" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b">Blister</text>
+<text x="416.0" y="344" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">5.1 kg</text>
+<text x="416.0" y="364" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c">98% copper</text>
+<path d="M467.0 288 l16 0 M478.0 283 l5 5 l-5 5" fill="none" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="515.9" y="275.8" width="24.2" height="24.2" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<rect x="515.9" y="276.1" width="24.2" height="23.9" fill="#0e6b8c"/>
+<rect x="515.9" y="275.8" width="24.2" height="24.2" fill="none" stroke="#16202b" stroke-width="2"/>
+<text x="528.0" y="324" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b">Anode</text>
+<text x="528.0" y="344" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">5.05 kg</text>
+<text x="528.0" y="364" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#0e6b8c">99% copper</text>
+<path d="M579.0 288 l16 0 M590.0 283 l5 5 l-5 5" fill="none" stroke="#16202b" stroke-width="2" stroke-linecap="round"/>
+<rect x="628.0" y="276.0" width="24.0" height="24.0" fill="#8fd3ea" stroke="#16202b" stroke-width="2"/>
+<rect x="628.0" y="276.0" width="24.0" height="24.0" fill="#0e6b8c"/>
+<rect x="628.0" y="276.0" width="24.0" height="24.0" fill="none" stroke="#16202b" stroke-width="2"/>
+<text x="640.0" y="324" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#16202b">Cathode</text>
+<text x="640.0" y="344" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">5.0 kg</text>
+<text x="640.0" y="364" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0e6b8c">99.99% copper</text>
+<text x="24" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#16202b">Round-number illustration: 0.5% ore, all copper recovered</text>
+</svg>
